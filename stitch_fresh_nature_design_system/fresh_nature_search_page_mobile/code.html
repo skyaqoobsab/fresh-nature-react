@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-container": "#b9edb0", "surface": "#fbf9f0", "on-tertiary": "#ffffff", "on-background": "#1b1c17", "surface-bright": "#fbf9f0", "inverse-primary": "#a5d1b3", "on-secondary-fixed": "#002203", "surface-container-low": "#f6f4eb", "outline-variant": "#c1c8c1", "inverse-on-surface": "#f3f1e8", "error": "#ba1a1a", "outline": "#717972", "primary": "#093420", "primary-container": "#234b35", "on-primary": "#ffffff", "background": "#fbf9f0", "secondary-fixed-dim": "#a1d498", "surface-container": "#f0eee5", "inverse-surface": "#30312b", "on-primary-fixed-variant": "#274f38", "surface-container-highest": "#e4e3da", "primary-fixed-dim": "#a5d1b3", "on-primary-fixed": "#002111", "surface-container-lowest": "#ffffff", "on-secondary-fixed-variant": "#235023", "secondary": "#3b6938", "on-primary-container": "#8fba9e", "on-error": "#ffffff", "error-container": "#ffdad6", "on-tertiary-container": "#e8a249", "on-surface-variant": "#414943", "surface-dim": "#dcdad1", "on-tertiary-fixed": "#2b1700", "on-secondary": "#ffffff", "surface-tint": "#3e674f", "secondary-fixed": "#bcf0b3", "tertiary-fixed": "#ffddb9", "on-tertiary-fixed-variant": "#663e00", "surface-container-high": "#eae8df", "tertiary-fixed-dim": "#ffb962", "tertiary": "#432700", "on-secondary-container": "#3f6d3c", "primary-fixed": "c0edcf", "on-surface": "#1b1c17", "surface-variant": "#e4e3da", "tertiary-container": "#613b00", "on-error-container": "#93000a" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin": "1.5rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "gutter": "1.5rem", "space-md": "1rem", "space-lg": "1.5rem" }, "fontFamily": { "body-md": ["Inter"], "label-lg": ["Inter"], "headline-lg-mobile": ["Poppins"], "display-lg-mobile": ["Poppins"], "headline-md": ["Poppins"], "headline-lg": ["Poppins"], "body-sm": ["Inter"], "headline-sm": ["Poppins"], "title-md": ["Poppins"], "label-md": ["Inter"], "body-lg": ["Inter"], "label-sm": ["Inter"], "display-lg": ["Poppins"] }, "fontSize": { "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}], "label-lg": ["15px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}], "headline-lg-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "600"}], "headline-md": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "headline-lg": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "600"}], "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}], "headline-sm": ["22px", {"lineHeight": "28px", "fontWeight": "600"}], "title-md": ["18px", {"lineHeight": "24px", "fontWeight": "600"}], "label-md": ["13px", {"lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "500"}], "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}], "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}], "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600"}] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen selection:bg-secondary-container selection:text-on-secondary-container"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(35,75,53,0.05)]"><div class="h-44 flex flex-col justify-between"><div class="w-full bg-secondary-container/60 px-space-md py-1 flex items-center justify-center gap-space-xs text-on-secondary-container"><span class="material-symbols-outlined text-sm leading-none">local_shipping</span><span class="font-label-sm text-label-sm font-medium tracking-wide">Free delivery on orders above ₹499</span></div><div class="px-space-md flex items-center justify-between gap-space-sm pt-space-xs"><div class="flex items-center gap-space-sm min-w-0"><img alt="Fresh Nature Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDgi-1mjRR62UWn-kB5gPAaGYbLpxxxRja0qDHlrAnwaQV_6sxrATVR4255jmje1t0QDkHzPN9YUDnFmTsSqsCF7JqP_I9jDq7ZPqX29yuX_bYqM9rXRarTsmliE3YIe1GwV5UgGERyZfuDDi7eVMqRUXpp-NT0zQVnRH1goRlByw9y8YIrKPatb6_bxIkfpsMb0iMW0O1qhn31dEMZuYIjOCYVvJ-Bg9uVLYin-NYO-w"/><div class="flex flex-col min-w-0"><span class="font-title-md text-title-md text-primary leading-tight font-semibold truncate">Fresh Nature</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Home</span></div></div><div class="flex items-center gap-space-xs shrink-0"><a aria-label="Wishlist" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container transition-colors" data-path="wishlist" href="#"><span class="material-symbols-outlined text-[22px]">favorite</span></a><a aria-label="Cart" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container relative transition-colors" data-path="cart" href="#"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute top-1.5 right-1.5 w-4 h-4 rounded-full bg-primary text-on-primary font-label-sm text-[10px] leading-none flex items-center justify-center font-bold">3</span></a><a aria-label="Profile" class="w-11 h-11 flex items-center justify-center rounded-full ml-0.5" data-path="profile" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiRgt7Q33w_-nS8Ne9Ci9EEuCMNVg5N3rVmkEo3WFkEX_xaGvIIpqArTqf6wb22j44tGSWR3vb_uOJx8ZWOPfF4HLa4fTysYXuuBr0-hZ56MlmfByGbOSDk_NPBkHEhflIO1SwG_Mq1YEkBPQ_DMORXyHyNQvi_ZI_g3vSDS1dExA0Pyps26CmkHhzPjSoTcj2Ks8QZxfKpXb4TXn7mm1Q7S96VwnNsl4zGPgYSjPs"/></a></div></div><div class="px-space-md pb-space-xs"><div class="relative flex items-center w-full"><span class="material-symbols-outlined absolute left-3.5 text-outline text-[20px] pointer-events-none">search</span><input class="w-full h-10 pl-10 pr-4 bg-surface-container-lowest rounded-xl font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary/20 shadow-[0_2px_12px_rgba(35,75,53,0.04)]" placeholder="Search healthy foods..." type="search"/></div></div><div class="overflow-x-auto no-scrollbar px-space-md pb-2 flex items-center gap-space-xs"><a class="shrink-0 px-3.5 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="home" href="#">Home</a><a class="shrink-0 px-3.5 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="shop-all" href="#">Shop All</a><a class="shrink-0 px-3.5 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="fruits" href="#">Fruits</a><a class="shrink-0 px-3.5 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="vegetables" href="#">Vegetables</a><a class="shrink-0 px-3.5 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="dry-fruits" href="#">Dry Fruits</a><a class="shrink-0 px-3.5 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="healthy-snacks" href="#">Healthy Snacks</a></div></div></header><main class="flex-1 flex flex-col relative w-full pt-44 pb-28 px-space-md bg-surface"><div class="flex flex-col w-full gap-space-md pb-space-lg">
+<div class="flex flex-col gap-space-sm">
+<div class="relative flex items-center w-full bg-surface-container-lowest rounded-xl shadow-[0_4px_16px_rgba(35,75,53,0.06)]">
+<span class="material-symbols-outlined absolute left-3.5 text-primary text-[20px] pointer-events-none">search</span>
+<input class="w-full h-12 pl-11 pr-11 bg-transparent rounded-xl font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none" id="fn-search-input" placeholder="Search fruits, vegetables and healthy foods..." type="search" value="Organic"/>
+<button aria-label="Clear search" class="absolute right-2 w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors" id="fn-clear-search" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<div class="flex items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-0.5">
+<button class="fn-suggestion shrink-0 px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm shadow-sm hover:bg-secondary-container hover:text-on-secondary-container transition-colors" data-suggestion="Organic Almonds" type="button">Organic Almonds</button>
+<button class="fn-suggestion shrink-0 px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm shadow-sm hover:bg-secondary-container hover:text-on-secondary-container transition-colors" data-suggestion="Fresh Bananas" type="button">Fresh Bananas</button>
+<button class="fn-suggestion shrink-0 px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm shadow-sm hover:bg-secondary-container hover:text-on-secondary-container transition-colors" data-suggestion="Chia Seeds" type="button">Chia Seeds</button>
+<button class="fn-suggestion shrink-0 px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm shadow-sm hover:bg-secondary-container hover:text-on-secondary-container transition-colors" data-suggestion="A2 Ghee" type="button">A2 Ghee</button>
+</div>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-low p-1 rounded-xl self-start">
+<button class="fn-state-tab px-3 py-1 rounded-lg font-label-sm text-label-sm bg-primary text-on-primary shadow-sm transition-all" data-state-tab="results" type="button">Results</button>
+<button class="fn-state-tab px-3 py-1 rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-all" data-state-tab="empty" type="button">Empty</button>
+<button class="fn-state-tab px-3 py-1 rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-all" data-state-tab="no-results" type="button">No Results</button>
+</div>
+</div>
+<div class="flex flex-col gap-space-md" id="fn-view-results">
+<div class="flex items-center justify-between gap-space-sm bg-surface-container-low p-2 rounded-xl">
+<button class="flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-surface-container-lowest text-primary font-label-md text-label-md shadow-sm active:scale-95 transition-transform" id="fn-open-filter" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+<span>Filter</span>
+<span class="ml-0.5 px-1.5 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-[10px] leading-none" id="fn-filter-badge">2</span>
+</button>
+<div class="relative">
+<button class="flex items-center gap-1 px-3.5 py-2 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm active:scale-95 transition-transform" id="fn-sort-btn" type="button">
+<span class="text-on-surface-variant">Sort:</span>
+<span class="text-primary font-semibold" id="fn-sort-label">Relevance</span>
+<span class="material-symbols-outlined text-[18px] text-primary">expand_more</span>
+</button>
+<div class="hidden absolute right-0 mt-2 w-44 bg-surface-container-lowest rounded-xl shadow-xl p-1.5 z-30" id="fn-sort-menu">
+<button class="fn-sort-option w-full text-left px-3 py-2 rounded-lg font-body-sm text-body-sm text-primary bg-secondary-container/50 font-medium" data-sort="Relevance" type="button">Relevance</button>
+<button class="fn-sort-option w-full text-left px-3 py-2 rounded-lg font-body-sm text-body-sm text-on-surface hover:bg-surface-container" data-sort="Price: Low to High" type="button">Price: Low to High</button>
+<button class="fn-sort-option w-full text-left px-3 py-2 rounded-lg font-body-sm text-body-sm text-on-surface hover:bg-surface-container" data-sort="Price: High to Low" type="button">Price: High to Low</button>
+<button class="fn-sort-option w-full text-left px-3 py-2 rounded-lg font-body-sm text-body-sm text-on-surface hover:bg-surface-container" data-sort="Top Rated" type="button">Top Rated</button>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between px-0.5">
+<span class="font-label-md text-label-md text-on-surface-variant">Showing <span class="text-on-surface font-semibold">4</span> organic results</span>
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+        100% Certified
+      </span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<article class="flex flex-col bg-surface-container-lowest rounded-xl p-2.5 shadow-[0_6px_20px_rgba(35,75,53,0.06)] relative">
+<div class="relative w-full aspect-square rounded-lg overflow-hidden bg-surface-container-low mb-2">
+<img class="w-full h-full object-cover" data-alt="Freshly harvested California organic almonds in a rustic ceramic bowl on a warm cream linen surface, natural morning sunlight casting soft shadows, vibrant earthy tones, high-resolution editorial food photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8x9egmidFfReVQhIE_WO1goVs6BZvmq4ytY6IytIsS4_GVNRrbYZkGOd9zaWVg1jnL5Wy039IFQ5vYSbUa9WaqTS-0ctj1X7_-ysi4T4ARLTBOCc31hOO4iKHeO2FuUlSC1lv-5jzp84Pn-Bi4_iJ7LM0AA77CXhML6AgOslwo15_cb7VJSeKCrjRpRuJH6cou9wLjioHuQiG8Y_kphvaZ80Muqfen0mNQXzMwPXY"/>
+<span class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded-full bg-on-tertiary-container text-on-tertiary font-label-sm text-[10px] font-semibold">20% OFF</span>
+<button aria-label="Add to wishlist" class="fn-wishlist-btn absolute top-1.5 right-1.5 w-7 h-7 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant shadow-sm active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</button>
+</div>
+<div class="flex flex-col flex-1 justify-between gap-1.5">
+<div>
+<h3 class="font-title-md text-[14px] leading-[18px] text-on-surface line-clamp-2">Organic California Almonds</h3>
+<div class="flex items-center justify-between mt-1">
+<span class="font-body-sm text-[12px] text-on-surface-variant">500g</span>
+<span class="flex items-center gap-0.5 font-label-sm text-[11px] text-on-surface">
+<span class="material-symbols-outlined text-[13px] text-on-tertiary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+                4.8
+              </span>
+</div>
+</div>
+<div class="flex items-center justify-between gap-1 pt-1">
+<div class="flex flex-col">
+<span class="font-title-md text-[15px] leading-tight text-primary">₹499</span>
+<span class="font-label-sm text-[11px] text-outline line-through">₹625</span>
+</div>
+<button class="fn-add-btn px-3 py-1.5 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm active:scale-95 transition-all" type="button">+ Add</button>
+</div>
+</div>
+</article>
+<article class="flex flex-col bg-surface-container-lowest rounded-xl p-2.5 shadow-[0_6px_20px_rgba(35,75,53,0.06)] relative">
+<div class="relative w-full aspect-square rounded-lg overflow-hidden bg-surface-container-low mb-2">
+<img class="w-full h-full object-cover" data-alt="Ripe organic Hass avocados cut in half showing creamy green flesh and pit, resting on a warm cream stone surface with fresh basil leaves, soft natural daylight, clean organic grocery photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM6-JI1AaJ1Z8v_dq3JfaLKuvZzfpvzUdRW5fh5Cn3FImrRA4NmpJAYmT-mA3YJoMeVcTletsJ6fGsdwcchvbUlK-urUCbiE_TY1qyEzczgY1vqxLN-FWyqBmBB7SfZVj0X2ZUWhoaofey_DS_qW9-08-Z3qdr8tegGgEbe6M7VTAZ4dEObs65cC86_NssRJw-kHFVVGFebJIp5dHmUxDFP1UqBFjOhLJEDmznim_x"/>
+<span class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[10px] font-semibold">FRESH</span>
+<button aria-label="Add to wishlist" class="fn-wishlist-btn absolute top-1.5 right-1.5 w-7 h-7 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant shadow-sm active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</button>
+</div>
+<div class="flex flex-col flex-1 justify-between gap-1.5">
+<div>
+<h3 class="font-title-md text-[14px] leading-[18px] text-on-surface line-clamp-2">Farm Fresh Hass Avocado</h3>
+<div class="flex items-center justify-between mt-1">
+<span class="font-body-sm text-[12px] text-on-surface-variant">2 pcs (350g)</span>
+<span class="flex items-center gap-0.5 font-label-sm text-[11px] text-on-surface">
+<span class="material-symbols-outlined text-[13px] text-on-tertiary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+                4.9
+              </span>
+</div>
+</div>
+<div class="flex items-center justify-between gap-1 pt-1">
+<div class="flex flex-col">
+<span class="font-title-md text-[15px] leading-tight text-primary">₹249</span>
+<span class="font-label-sm text-[11px] text-outline line-through">₹299</span>
+</div>
+<button class="fn-add-btn px-3 py-1.5 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm active:scale-95 transition-all" type="button">+ Add</button>
+</div>
+</div>
+</article>
+<article class="flex flex-col bg-surface-container-lowest rounded-xl p-2.5 shadow-[0_6px_20px_rgba(35,75,53,0.06)] relative">
+<div class="relative w-full aspect-square rounded-lg overflow-hidden bg-surface-container-low mb-2">
+<img class="w-full h-full object-cover" data-alt="Crisp organic baby spinach leaves with tiny morning dew droplets in a woven bamboo basket on a warm cream backdrop, bright natural lighting, lush forest green tones, appetizing food photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmyKQoQ8536zzPNHXd6RwmKmii5H1GeOEVqQ3xZU3K4-Jn0UIPD2g2CPQwqx4_Ndu13lH8Vgtb2lmfaaT-J3sUF0zHv22hrz6Qz9XV1scbO9T6n1iBBM8xs7T-WZmJGo5eLzwNLc3m2yWHa1fJ8Geu0PeIu1yOKL7fO9wp2MIXS8WS4LNgBaS6Ll0dB83C_aqO2ACVkh1Fs30lTq8zIKMTCb4qbtYhXd9Ug1MYBXZ5"/>
+<span class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded-full bg-on-tertiary-container text-on-tertiary font-label-sm text-[10px] font-semibold">15% OFF</span>
+<button aria-label="Add to wishlist" class="fn-wishlist-btn absolute top-1.5 right-1.5 w-7 h-7 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant shadow-sm active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</button>
+</div>
+<div class="flex flex-col flex-1 justify-between gap-1.5">
+<div>
+<h3 class="font-title-md text-[14px] leading-[18px] text-on-surface line-clamp-2">Organic Baby Spinach</h3>
+<div class="flex items-center justify-between mt-1">
+<span class="font-body-sm text-[12px] text-on-surface-variant">250g</span>
+<span class="flex items-center gap-0.5 font-label-sm text-[11px] text-on-surface">
+<span class="material-symbols-outlined text-[13px] text-on-tertiary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+                4.7
+              </span>
+</div>
+</div>
+<div class="flex items-center justify-between gap-1 pt-1">
+<div class="flex flex-col">
+<span class="font-title-md text-[15px] leading-tight text-primary">₹68</span>
+<span class="font-label-sm text-[11px] text-outline line-through">₹80</span>
+</div>
+<button class="fn-add-btn px-3 py-1.5 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm active:scale-95 transition-all" type="button">+ Add</button>
+</div>
+</div>
+</article>
+<article class="flex flex-col bg-surface-container-lowest rounded-xl p-2.5 shadow-[0_6px_20px_rgba(35,75,53,0.06)] relative">
+<div class="relative w-full aspect-square rounded-lg overflow-hidden bg-surface-container-low mb-2">
+<img class="w-full h-full object-cover" data-alt="Glass jar of golden raw forest honey with a wooden honey dipper dripping amber honey on a warm cream surface, surrounded by wildflowers, warm sunlit editorial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeoQF9PTzErQbVr4P9TVbdcgGqScB97bWqUdMc659QftAg9gLKNb1j2ZIpbhD0Gr4GuearMdU9w-ZX-IvMVTuQ8FNCD6t1PvrtrKe6h7hbxuYjpg9C6WvVXZzdig12rr7_44hBxayiNI5_vX7BGJXZF7PZ1Aqs2gv2NUGD-YkKAV6PsVLXNwd1VI6VyRjiEYrJXSGLaHhUG29D1UPPD1Dw2fCdzxUgXwxYWskm2Xsw"/>
+<span class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded-full bg-on-tertiary-container text-on-tertiary font-label-sm text-[10px] font-semibold">10% OFF</span>
+<button aria-label="Add to wishlist" class="fn-wishlist-btn absolute top-1.5 right-1.5 w-7 h-7 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant shadow-sm active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</button>
+</div>
+<div class="flex flex-col flex-1 justify-between gap-1.5">
+<div>
+<h3 class="font-title-md text-[14px] leading-[18px] text-on-surface line-clamp-2">Wild Forest Raw Honey</h3>
+<div class="flex items-center justify-between mt-1">
+<span class="font-body-sm text-[12px] text-on-surface-variant">500g</span>
+<span class="flex items-center gap-0.5 font-label-sm text-[11px] text-on-surface">
+<span class="material-symbols-outlined text-[13px] text-on-tertiary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+                4.9
+              </span>
+</div>
+</div>
+<div class="flex items-center justify-between gap-1 pt-1">
+<div class="flex flex-col">
+<span class="font-title-md text-[15px] leading-tight text-primary">₹385</span>
+<span class="font-label-sm text-[11px] text-outline line-through">₹430</span>
+</div>
+<button class="fn-add-btn px-3 py-1.5 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm active:scale-95 transition-all" type="button">+ Add</button>
+</div>
+</div>
+</article>
+</div>
+<section class="flex flex-col gap-space-sm pt-space-sm">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Trending Products</h2>
+<span class="font-label-md text-label-md text-primary flex items-center gap-0.5">
+          View all
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</span>
+</div>
+<div class="flex gap-space-sm overflow-x-auto no-scrollbar pb-2">
+<article class="shrink-0 w-40 flex flex-col bg-surface-container-lowest rounded-xl p-2.5 shadow-[0_6px_20px_rgba(35,75,53,0.06)]">
+<div class="relative w-full aspect-square rounded-lg overflow-hidden bg-surface-container-low mb-2">
+<img class="w-full h-full object-cover" data-alt="Crisp red Kashmiri apples with water droplets on a warm cream tabletop, soft morning light, organic fruit market aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsl10Lr0ech20yAJJGFkENgy_IXYHN-2rsG89m0z6oM7r-s7lwJ2K-TS_cNF3rQfM2Y4iW8g6h-nnNaRUbsLkujxbqzHD-eRinF9P1WD0WuzqJBb8pE0DVXtAFsv2MdVMPQYyWWD6BVIIQJq5krlpnuKau-C4WbqnMRupa5XfQYWxEHDmF8Ln-wdXazr4XhVVplNaq1UxvjoIMQDsZNNeNeUObQOeM_5dSs4Rd2iU4"/>
+<span class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[10px] font-semibold">POPULAR</span>
+</div>
+<h3 class="font-title-md text-[13px] leading-[17px] text-on-surface truncate">Kashmiri Apples</h3>
+<span class="font-body-sm text-[11px] text-on-surface-variant">1 kg</span>
+<div class="flex items-center justify-between mt-1.5">
+<span class="font-title-md text-[14px] text-primary">₹189</span>
+<button class="fn-add-btn px-2.5 py-1 rounded-lg bg-secondary-container text-on-secondary-container font-label-sm text-[11px] font-semibold active:scale-95 transition-all" type="button">+ Add</button>
+</div>
+</article>
+<article class="shrink-0 w-40 flex flex-col bg-surface-container-lowest rounded-xl p-2.5 shadow-[0_6px_20px_rgba(35,75,53,0.06)]">
+<div class="relative w-full aspect-square rounded-lg overflow-hidden bg-surface-container-low mb-2">
+<img class="w-full h-full object-cover" data-alt="Roasted organic fox nuts makhana in a matte ceramic bowl with a pinch of pink salt, warm cream background, natural daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDTBuQMhY8HeBwjN8M5JtPWu9HJbilZF46s-G89SNEbCXgtzDHHxjaxstvgrrx9tRB93A2a3pGFQTNXJ2ECl7i_gXl_zOD9mB7lyzn027MRnb3XEY7jT82w30HNzLu1FFM9p4N34uFvq5wAdzDpyc3I-XcX7oydnO-2JD_9DQgVXq5zAch7BbWHkmkQbulzhQkW_gGIVTqrRJFNFG1UDvxMJ2r_zuGrXks1Z9dw8op"/>
+<span class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded-full bg-on-tertiary-container text-on-tertiary font-label-sm text-[10px] font-semibold">12% OFF</span>
+</div>
+<h3 class="font-title-md text-[13px] leading-[17px] text-on-surface truncate">Roasted Makhana</h3>
+<span class="font-body-sm text-[11px] text-on-surface-variant">100g</span>
+<div class="flex items-center justify-between mt-1.5">
+<span class="font-title-md text-[14px] text-primary">₹149</span>
+<button class="fn-add-btn px-2.5 py-1 rounded-lg bg-secondary-container text-on-secondary-container font-label-sm text-[11px] font-semibold active:scale-95 transition-all" type="button">+ Add</button>
+</div>
+</article>
+<article class="shrink-0 w-40 flex flex-col bg-surface-container-lowest rounded-xl p-2.5 shadow-[0_6px_20px_rgba(35,75,53,0.06)]">
+<div class="relative w-full aspect-square rounded-lg overflow-hidden bg-surface-container-low mb-2">
+<img class="w-full h-full object-cover" data-alt="Cold-pressed virgin coconut oil in a clear glass bottle beside a fresh halved coconut on a warm cream surface, clean natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYbvT4Oc9VBAIAUnloQgEPs4vh5i-aItwrzBQMj6n9dm8-WQokrj0q4Mre7oH_F7dzaWxSd-pYDjqhjDWdOTUynjzpLmY0Swlcv2E4xDAdBgVcbq3N2EGM69-ZBxv-YPfxwo9flZ22nmkSjpUSi53Fqjd4vD-g6nzUGysTK49xrN0Bufgc4EwyUTFgWn5081QlCisbEDOiW_kWXVsMGvk9QnIovGfvargGjrzCG0Jb"/>
+</div>
+<h3 class="font-title-md text-[13px] leading-[17px] text-on-surface truncate">Virgin Coconut Oil</h3>
+<span class="font-body-sm text-[11px] text-on-surface-variant">500ml</span>
+<div class="flex items-center justify-between mt-1.5">
+<span class="font-title-md text-[14px] text-primary">₹320</span>
+<button class="fn-add-btn px-2.5 py-1 rounded-lg bg-secondary-container text-on-secondary-container font-label-sm text-[11px] font-semibold active:scale-95 transition-all" type="button">+ Add</button>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="hidden flex-col gap-space-lg" id="fn-view-empty">
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h2 class="font-title-md text-title-md text-on-surface">Recent Searches</h2>
+<button class="font-label-md text-label-md text-primary hover:underline" id="fn-clear-recent" type="button">Clear</button>
+</div>
+<div class="flex flex-wrap gap-space-xs" id="fn-recent-list">
+<button class="fn-recent-chip flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm" type="button">
+<span>Organic Almonds</span>
+<span class="material-symbols-outlined text-[15px] text-on-surface-variant">close</span>
+</button>
+<button class="fn-recent-chip flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm" type="button">
+<span>Avocado</span>
+<span class="material-symbols-outlined text-[15px] text-on-surface-variant">close</span>
+</button>
+<button class="fn-recent-chip flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm" type="button">
+<span>Spinach</span>
+<span class="material-symbols-outlined text-[15px] text-on-surface-variant">close</span>
+</button>
+</div>
+</section>
+<section class="flex flex-col gap-space-sm">
+<h2 class="font-title-md text-title-md text-on-surface">Trending Searches</h2>
+<div class="flex flex-wrap gap-space-xs">
+<button class="fn-suggestion flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md shadow-sm active:scale-95 transition-transform" data-suggestion="Kashmiri Apples" type="button">
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+<span>Kashmiri Apples</span>
+</button>
+<button class="fn-suggestion flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md shadow-sm active:scale-95 transition-transform" data-suggestion="Raw Honey" type="button">
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+<span>Raw Honey</span>
+</button>
+<button class="fn-suggestion flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md shadow-sm active:scale-95 transition-transform" data-suggestion="Makhana" type="button">
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+<span>Makhana</span>
+</button>
+<button class="fn-suggestion flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md shadow-sm active:scale-95 transition-transform" data-suggestion="Coconut Oil" type="button">
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+<span>Coconut Oil</span>
+</button>
+</div>
+</section>
+<div class="flex flex-col items-center text-center bg-surface-container-low rounded-xl p-space-lg gap-space-sm mt-2">
+<div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[32px]">eco</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">Freshness awaits</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-[260px]">Search for farm-fresh fruits, crisp vegetables, or wholesome organic pantry staples.</p>
+</div>
+</div>
+<div class="hidden flex-col items-center text-center bg-surface-container-lowest rounded-xl p-space-lg gap-space-md shadow-[0_8px_24px_rgba(35,75,53,0.06)] mt-2" id="fn-view-no-results">
+<div class="w-20 h-20 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[40px]">search_off</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">No matching products found</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-[270px]">We couldn't find anything for your search. Try a different keyword or explore our fresh categories.</p>
+</div>
+<div class="flex flex-col w-full gap-space-xs pt-1">
+<button class="w-full py-3 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg shadow-sm active:scale-98 transition-transform" data-path="categories" type="button">Browse Categories</button>
+<button class="w-full py-2.5 rounded-xl bg-secondary-container text-on-secondary-container font-label-md text-label-md active:scale-98 transition-transform" id="fn-reset-search-btn" type="button">Reset Search</button>
+</div>
+</div>
+<div class="hidden fixed inset-0 z-50 flex items-end justify-center bg-on-surface/40 backdrop-blur-xs" id="fn-filter-sheet">
+<div class="w-full max-w-[390px] bg-surface-container-lowest rounded-t-2xl p-space-md shadow-2xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Filter Products</h3>
+<button class="w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface" id="fn-close-filter" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant">Category</span>
+<div class="flex flex-wrap gap-space-xs">
+<button class="fn-filter-pill px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm" type="button">Organic</button>
+<button class="fn-filter-pill px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-sm text-label-sm" type="button">Fruits</button>
+<button class="fn-filter-pill px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-sm text-label-sm" type="button">Vegetables</button>
+<button class="fn-filter-pill px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm" type="button">Dry Fruits</button>
+</div>
+</div>
+<div class="flex items-center gap-space-sm pt-2">
+<button class="flex-1 py-3 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg shadow-sm" id="fn-apply-filter" type="button">Apply Filters</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    const input = document.getElementById('fn-search-input');
+    const clearBtn = document.getElementById('fn-clear-search');
+    const stateTabs = document.querySelectorAll('.fn-state-tab');
+    const views = {
+      results: document.getElementById('fn-view-results'),
+      empty: document.getElementById('fn-view-empty'),
+      'no-results': document.getElementById('fn-view-no-results')
+    };
+
+    function switchState(target) {
+      Object.keys(views).forEach(key => {
+        if (key === target) {
+          views[key].classList.remove('hidden');
+          views[key].classList.add('flex');
+        } else {
+          views[key].classList.add('hidden');
+          views[key].classList.remove('flex');
+        }
+      });
+      stateTabs.forEach(tab => {
+        const active = tab.dataset.stateTab === target;
+        tab.classList.toggle('bg-primary', active);
+        tab.classList.toggle('text-on-primary', active);
+        tab.classList.toggle('shadow-sm', active);
+        tab.classList.toggle('text-on-surface-variant', !active);
+      });
+    }
+
+    stateTabs.forEach(tab => {
+      tab.addEventListener('click', () => switchState(tab.dataset.stateTab));
+    });
+
+    clearBtn.addEventListener('click', () => {
+      input.value = '';
+      input.focus();
+      switchState('empty');
+    });
+
+    document.querySelectorAll('.fn-suggestion').forEach(btn => {
+      btn.addEventListener('click', () => {
+        input.value = btn.dataset.suggestion;
+        switchState('results');
+      });
+    });
+
+    const resetBtn = document.getElementById('fn-reset-search-btn');
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        input.value = 'Organic';
+        switchState('results');
+      });
+    }
+
+    const recentList = document.getElementById('fn-recent-list');
+    document.querySelectorAll('.fn-recent-chip').forEach(chip => {
+      chip.addEventListener('click', () => chip.remove());
+    });
+    const clearRecent = document.getElementById('fn-clear-recent');
+    if (clearRecent && recentList) {
+      clearRecent.addEventListener('click', () => {
+        recentList.innerHTML = '<span class="font-body-sm text-body-sm text-on-surface-variant">No recent searches</span>';
+      });
+    }
+
+    const sortBtn = document.getElementById('fn-sort-btn');
+    const sortMenu = document.getElementById('fn-sort-menu');
+    const sortLabel = document.getElementById('fn-sort-label');
+    if (sortBtn && sortMenu) {
+      sortBtn.addEventListener('click', () => sortMenu.classList.toggle('hidden'));
+      document.querySelectorAll('.fn-sort-option').forEach(opt => {
+        opt.addEventListener('click', () => {
+          sortLabel.textContent = opt.dataset.sort;
+          sortMenu.classList.add('hidden');
+        });
+      });
+    }
+
+    const filterSheet = document.getElementById('fn-filter-sheet');
+    const openFilter = document.getElementById('fn-open-filter');
+    const closeFilter = document.getElementById('fn-close-filter');
+    const applyFilter = document.getElementById('fn-apply-filter');
+    if (openFilter && filterSheet) {
+      openFilter.addEventListener('click', () => filterSheet.classList.remove('hidden'));
+      closeFilter.addEventListener('click', () => filterSheet.classList.add('hidden'));
+      applyFilter.addEventListener('click', () => filterSheet.classList.add('hidden'));
+    }
+
+    document.querySelectorAll('.fn-filter-pill').forEach(pill => {
+      pill.addEventListener('click', () => {
+        const isSelected = pill.classList.contains('bg-primary');
+        pill.classList.toggle('bg-primary', !isSelected);
+        pill.classList.toggle('text-on-primary', !isSelected);
+        pill.classList.toggle('bg-surface-container-low', isSelected);
+        pill.classList.toggle('text-on-surface', isSelected);
+      });
+    });
+
+    document.querySelectorAll('.fn-wishlist-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const icon = btn.querySelector('.material-symbols-outlined');
+        const filled = icon.style.fontVariationSettings.includes('1');
+        icon.style.fontVariationSettings = filled ? "'FILL' 0" : "'FILL' 1";
+        btn.classList.toggle('text-error', !filled);
+        btn.classList.toggle('text-on-surface-variant', filled);
+      });
+    });
+
+    document.querySelectorAll('.fn-add-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const original = btn.textContent;
+        btn.textContent = 'Added';
+        setTimeout(() => {
+          btn.textContent = original;
+        }, 1000);
+      });
+    });
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(35,75,53,0.05)]" data-active-classes="text-primary font-semibold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-14 rounded-xl text-on-surface-variant hover:text-primary transition-all" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-[11px]">Home</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-14 rounded-xl text-on-surface-variant hover:text-primary transition-all" data-path="categories" href="#"><span class="material-symbols-outlined text-[24px]">grid_view</span><span class="font-label-sm text-[11px]">Categories</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-14 rounded-xl text-on-surface-variant hover:text-primary transition-all" data-path="wishlist" href="#"><span class="material-symbols-outlined text-[24px]">favorite</span><span class="font-label-sm text-[11px]">Wishlist</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-14 rounded-xl text-on-surface-variant hover:text-primary transition-all relative" data-path="cart" href="#"><div class="relative leading-none"><span class="material-symbols-outlined text-[24px]">shopping_bag</span><span class="absolute -top-1 -right-2 w-3.5 h-3.5 rounded-full bg-primary text-on-primary font-label-sm text-[9px] leading-none flex items-center justify-center font-bold">3</span></div><span class="font-label-sm text-[11px]">Cart</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-14 rounded-xl text-on-surface-variant hover:text-primary transition-all" data-path="profile" href="#"><span class="material-symbols-outlined text-[24px]">person</span><span class="font-label-sm text-[11px]">Profile</span></a></div></nav></body></html>
