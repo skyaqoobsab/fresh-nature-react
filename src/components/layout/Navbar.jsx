@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useNavigate } from 'react-router-dom'
 import { Icon } from '../ui'
+import { useAuth } from '../../context/AuthContext'
 
 const CATEGORY_LINKS = [
   { label: 'Home', to: '/' },
@@ -41,6 +42,7 @@ export function Navbar({
   const [searchQuery, setSearchQuery] = useState('')
   const desktopSearchRef = useRef(null)
   const navigate = useNavigate()
+  const { currentUser, userProfile, logout } = useAuth()
 
   useEffect(() => {
     const handleKeyDown = (event) => {
@@ -156,22 +158,87 @@ export function Navbar({
               <Icon name={mobileSearchOpen ? 'close' : 'search'} className="text-[24px]" />
             </button>
 
-            <Link
-              to="/account"
-              className="hidden sm:flex items-center gap-space-sm p-1.5 rounded-xl hover:bg-surface-container-high transition-colors"
-            >
-              <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
-                <Icon name="person" className="text-on-primary text-[18px]" />
+            {currentUser ? (
+              <div className="relative group hidden sm:block">
+                <Link
+                  to="/account"
+                  className="flex items-center gap-space-sm p-1.5 rounded-xl hover:bg-surface-container-high transition-colors"
+                >
+                  {userProfile?.photoURL ? (
+                    <img
+                      src={userProfile.photoURL}
+                      alt={userProfile.displayName}
+                      className="w-8 h-8 rounded-full object-cover ring-2 ring-primary/20"
+                      referrerPolicy="no-referrer"
+                    />
+                  ) : (
+                    <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary font-bold text-xs">
+                      {userProfile?.displayName ? userProfile.displayName.charAt(0).toUpperCase() : <Icon name="person" className="text-[18px]" />}
+                    </div>
+                  )}
+                  <div className="hidden md:flex flex-col text-left">
+                    <span className="font-label-sm text-label-sm text-on-surface-variant truncate max-w-[100px]">
+                      Hi, {(userProfile?.displayName || 'User').split(' ')[0]}
+                    </span>
+                    <span className="font-label-md text-label-md text-on-surface font-medium">
+                      My Account
+                    </span>
+                  </div>
+                </Link>
+
+                {/* Dropdown Menu on hover */}
+                <div className="absolute right-0 top-full pt-1 hidden group-hover:block z-50 min-w-[210px]">
+                  <div className="bg-surface-container-lowest rounded-2xl p-2 shadow-lg border border-surface-container/80 space-y-1">
+                    <div className="px-3 py-2 border-b border-surface-container/60">
+                      <p className="font-label-md font-bold text-primary truncate">
+                        {userProfile?.displayName}
+                      </p>
+                      <p className="font-label-sm text-[12px] text-on-surface-variant truncate">
+                        {userProfile?.email}
+                      </p>
+                    </div>
+                    <Link
+                      to="/account"
+                      className="flex items-center gap-2 px-3 py-2 rounded-xl text-sm font-medium text-on-surface hover:bg-surface-container-low transition-colors"
+                    >
+                      <Icon name="person" className="text-[18px]" />
+                      My Account
+                    </Link>
+                    <Link
+                      to="/track-order"
+                      className="flex items-center gap-2 px-3 py-2 rounded-xl text-sm font-medium text-on-surface hover:bg-surface-container-low transition-colors"
+                    >
+                      <Icon name="local_shipping" className="text-[18px]" />
+                      Track Orders
+                    </Link>
+                    <button
+                      type="button"
+                      onClick={() => logout()}
+                      className="w-full flex items-center gap-2 px-3 py-2 rounded-xl text-sm font-medium text-error hover:bg-error/10 transition-colors cursor-pointer text-left"
+                    >
+                      <Icon name="logout" className="text-[18px]" />
+                      Sign Out
+                    </button>
+                  </div>
+                </div>
               </div>
-              <div className="hidden md:flex flex-col text-left">
-                <span className="font-label-sm text-label-sm text-on-surface-variant">
-                  Welcome
-                </span>
-                <span className="font-label-md text-label-md text-on-surface font-medium">
-                  My Account
-                </span>
+            ) : (
+              <div className="hidden sm:flex items-center gap-2">
+                <Link
+                  to="/login"
+                  className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-primary font-label-md font-semibold hover:bg-surface-container-high transition-colors text-sm"
+                >
+                  <Icon name="login" className="text-[18px]" />
+                  <span>Sign In</span>
+                </Link>
+                <Link
+                  to="/register"
+                  className="hidden md:inline-flex items-center px-3.5 py-1.5 rounded-xl bg-secondary-container text-on-secondary-fixed font-label-md font-bold hover:bg-secondary/20 transition-colors text-sm shadow-sm"
+                >
+                  Register
+                </Link>
               </div>
-            </Link>
+            )}
 
             <Link
               to="/wishlist"
@@ -266,6 +333,61 @@ export function Navbar({
               aria-label="Mobile menu"
               className="px-4 py-3 flex flex-col gap-1"
             >
+              {currentUser ? (
+                <div className="p-3 mb-2 rounded-2xl bg-surface-container-low border border-surface-container flex items-center justify-between">
+                  <div className="flex items-center gap-2.5 min-w-0">
+                    {userProfile?.photoURL ? (
+                      <img
+                        src={userProfile.photoURL}
+                        alt={userProfile.displayName}
+                        className="w-9 h-9 rounded-full object-cover ring-1 ring-primary/20"
+                        referrerPolicy="no-referrer"
+                      />
+                    ) : (
+                      <div className="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-sm">
+                        {userProfile?.displayName?.charAt(0).toUpperCase() || 'U'}
+                      </div>
+                    )}
+                    <div className="min-w-0">
+                      <p className="font-label-md font-bold text-primary truncate text-sm">
+                        {userProfile?.displayName}
+                      </p>
+                      <p className="font-label-sm text-xs text-on-surface-variant truncate">
+                        {userProfile?.email}
+                      </p>
+                    </div>
+                  </div>
+                  <button
+                    onClick={() => {
+                      logout()
+                      setMobileMenuOpen(false)
+                    }}
+                    className="p-1.5 text-error hover:bg-error/10 rounded-lg cursor-pointer"
+                    title="Sign Out"
+                  >
+                    <Icon name="logout" className="text-[20px]" />
+                  </button>
+                </div>
+              ) : (
+                <div className="grid grid-cols-2 gap-2 mb-3">
+                  <Link
+                    to="/login"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl border border-primary text-primary font-label-md font-semibold text-center hover:bg-primary/5 transition-colors text-sm"
+                  >
+                    <Icon name="login" className="text-[18px]" />
+                    Sign In
+                  </Link>
+                  <Link
+                    to="/register"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-primary text-on-primary font-label-md font-semibold text-center hover:bg-primary-container transition-colors text-sm shadow-sm"
+                  >
+                    <Icon name="person_add" className="text-[18px]" />
+                    Register
+                  </Link>
+                </div>
+              )}
               {CATEGORY_LINKS.map((item) => (
                 <NavLink
                   key={item.to}
