@@ -1,0 +1,7 @@
+export { CategoryCard } from './CategoryCard'
+export { HeroSection } from './HeroSection'
+export { NewsletterSection } from './NewsletterSection'
+export { ProductCard } from './ProductCard'
+export { PromoBanner } from './PromoBanner'
+export { TestimonialsSection } from './TestimonialsSection'
+export { WhyChooseSection } from './WhyChooseSection'
