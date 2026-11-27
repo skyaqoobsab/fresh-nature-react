@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-container": "#b9edb0", "surface": "#fbf9f0", "on-tertiary": "#ffffff", "on-background": "#1b1c17", "surface-bright": "#fbf9f0", "inverse-primary": "#a5d1b3", "on-secondary-fixed": "#002203", "surface-container-low": "#f6f4eb", "outline-variant": "#c1c8c1", "inverse-on-surface": "#f3f1e8", "error": "#ba1a1a", "outline": "#717972", "primary": "#093420", "primary-container": "#234b35", "on-primary": "#ffffff", "background": "#fbf9f0", "secondary-fixed-dim": "#a1d498", "surface-container": "#f0eee5", "inverse-surface": "#30312b", "on-primary-fixed-variant": "#274f38", "surface-container-highest": "#e4e3da", "primary-fixed-dim": "#a5d1b3", "on-primary-fixed": "#002111", "surface-container-lowest": "#ffffff", "on-secondary-fixed-variant": "#235023", "secondary": "#3b6938", "on-primary-container": "#8fba9e", "on-error": "#ffffff", "error-container": "#ffdad6", "on-tertiary-container": "#e8a249", "on-surface-variant": "#414943", "surface-dim": "#dcdad1", "on-tertiary-fixed": "#2b1700", "on-secondary": "#ffffff", "surface-tint": "#3e674f", "secondary-fixed": "#bcf0b3", "tertiary-fixed": "#ffddb9", "on-tertiary-fixed-variant": "#663e00", "surface-container-high": "#eae8df", "tertiary-fixed-dim": "#ffb962", "tertiary": "#432700", "on-secondary-container": "#3f6d3c", "primary-fixed": "c0edcf", "on-surface": "#1b1c17", "surface-variant": "#e4e3da", "tertiary-container": "#613b00", "on-error-container": "#93000a" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin": "1.5rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "gutter": "1.5rem", "space-md": "1rem", "space-lg": "1.5rem" }, "fontFamily": { "body-md": ["Inter"], "label-lg": ["Inter"], "headline-lg-mobile": ["Poppins"], "display-lg-mobile": ["Poppins"], "headline-md": ["Poppins"], "headline-lg": ["Poppins"], "body-sm": ["Inter"], "headline-sm": ["Poppins"], "title-md": ["Poppins"], "label-md": ["Inter"], "body-lg": ["Inter"], "label-sm": ["Inter"], "display-lg": ["Poppins"] }, "fontSize": { "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}], "label-lg": ["15px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}], "headline-lg-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "600"}], "headline-md": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "headline-lg": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "600"}], "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}], "headline-sm": ["22px", {"lineHeight": "28px", "fontWeight": "600"}], "title-md": ["18px", {"lineHeight": "24px", "fontWeight": "600"}], "label-md": ["13px", {"lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "500"}], "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}], "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}], "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600"}] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen selection:bg-secondary-container selection:text-on-secondary-container"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(35,75,53,0.05)]"><div class="h-44 flex flex-col justify-between"><div class="w-full bg-secondary-container/60 px-space-md py-1 flex items-center justify-center gap-space-xs text-on-secondary-container"><span class="material-symbols-outlined text-sm leading-none">local_shipping</span><span class="font-label-sm text-label-sm font-medium tracking-wide">Free delivery on orders above ₹499</span></div><div class="px-space-md flex items-center justify-between gap-space-sm pt-space-xs"><div class="flex items-center gap-space-sm min-w-0"><img alt="Fresh Nature Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDgi-1mjRR62UWn-kB5gPAaGYbLpxxxRja0qDHlrAnwaQV_6sxrATVR4255jmje1t0QDkHzPN9YUDnFmTsSqsCF7JqP_I9jDq7ZPqX29yuX_bYqM9rXRarTsmliE3YIe1GwV5UgGERyZfuDDi7eVMqRUXpp-NT0zQVnRH1goRlByw9y8YIrKPatb6_bxIkfpsMb0iMW0O1qhn31dEMZuYIjOCYVvJ-Bg9uVLYin-NYO-w"/><div class="flex flex-col min-w-0"><span class="font-title-md text-title-md text-primary leading-tight font-semibold truncate">Fresh Nature</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Home</span></div></div><div class="flex items-center gap-space-xs shrink-0"><a aria-label="Wishlist" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container transition-colors" data-path="wishlist" href="#"><span class="material-symbols-outlined text-[22px]">favorite</span></a><a aria-label="Cart" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container relative transition-colors" data-path="cart" href="#"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute top-1.5 right-1.5 w-4 h-4 rounded-full bg-primary text-on-primary font-label-sm text-[10px] leading-none flex items-center justify-center font-bold">3</span></a><a aria-label="Profile" class="w-11 h-11 flex items-center justify-center rounded-full ml-0.5" data-path="profile" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiRgt7Q33w_-nS8Ne9Ci9EEuCMNVg5N3rVmkEo3WFkEX_xaGvIIpqArTqf6wb22j44tGSWR3vb_uOJx8ZWOPfF4HLa4fTysYXuuBr0-hZ56MlmfByGbOSDk_NPBkHEhflIO1SwG_Mq1YEkBPQ_DMORXyHyNQvi_ZI_g3vSDS1dExA0Pyps26CmkHhzPjSoTcj2Ks8QZxfKpXb4TXn7mm1Q7S96VwnNsl4zGPgYSjPs"/></a></div></div><div class="px-space-md pb-space-xs"><div class="relative flex items-center w-full"><span class="material-symbols-outlined absolute left-3.5 text-outline text-[20px] pointer-events-none">search</span><input class="w-full h-10 pl-10 pr-4 bg-surface-container-lowest rounded-xl font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary/20 shadow-[0_2px_12px_rgba(35,75,53,0.04)]" placeholder="Search healthy foods..." type="search"/></div></div><div class="overflow-x-auto no-scrollbar px-space-md pb-2 flex items-center gap-space-xs"><a class="shrink-0 px-3.5 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="home" href="#">Home</a><a class="shrink-0 px-3.5 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="shop-all" href="#">Shop All</a><a class="shrink-0 px-3.5 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="fruits" href="#">Fruits</a><a class="shrink-0 px-3.5 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="vegetables" href="#">Vegetables</a><a class="shrink-0 px-3.5 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="dry-fruits" href="#">Dry Fruits</a><a class="shrink-0 px-3.5 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="healthy-snacks" href="#">Healthy Snacks</a></div></div></header><main class="flex-1 flex flex-col relative w-full pt-44 pb-28 px-space-md bg-surface"><div class="flex flex-col w-full pb-6 space-y-4">
+<!-- Search Bar within Category View -->
+<div class="relative w-full">
+<div class="relative flex items-center w-full">
+<span class="material-symbols-outlined absolute left-3.5 text-outline text-[20px] pointer-events-none">search</span>
+<input class="w-full h-11 pl-10 pr-10 bg-surface-container-lowest rounded-xl font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none shadow-[0_2px_8px_rgba(35,75,53,0.04)]" id="categorySearchInput" placeholder="Search categories or items..." type="search"/>
+<button aria-label="Clear search" class="hidden absolute right-3 w-6 h-6 flex items-center justify-center rounded-full bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest transition-colors" id="clearSearchBtn">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+</div>
+<!-- Breadcrumb / Section Header -->
+<div class="flex flex-col space-y-1.5 pt-1">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold tracking-wide">
+<span class="material-symbols-outlined text-[14px]">category</span>
+        Categories
+      </span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">•</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">8 Curated Aisles</span>
+</div>
+<h1 class="font-headline-sm text-headline-sm text-primary-container tracking-tight">
+      Explore Healthy Goodness
+    </h1>
+<p class="font-label-md text-label-md text-on-surface-variant">
+      Find everything you need for a healthier lifestyle.
+    </p>
+</div>
+<!-- Quick Filter Chips -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5 -mx-space-md px-space-md">
+<button class="filter-chip active-filter shrink-0 px-3 py-1.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm shadow-sm transition-all" data-filter="all">
+      All Categories
+    </button>
+<button class="filter-chip shrink-0 px-3 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm shadow-[0_1px_4px_rgba(35,75,53,0.05)] transition-all" data-filter="produce">
+      Fresh Farm
+    </button>
+<button class="filter-chip shrink-0 px-3 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm shadow-[0_1px_4px_rgba(35,75,53,0.05)] transition-all" data-filter="pantry">
+      Pantry Staples
+    </button>
+<button class="filter-chip shrink-0 px-3 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm shadow-[0_1px_4px_rgba(35,75,53,0.05)] transition-all" data-filter="nutrition">
+      High Protein
+    </button>
+</div>
+<!-- Category Grid: 2 columns mobile, 12px gap -->
+<div class="grid grid-cols-2 gap-3 pt-1" id="categoryGrid">
+<!-- Category 1: Fresh Fruits -->
+<a class="category-card group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_rgba(35,75,53,0.05)] active:scale-[0.98] transition-transform duration-150" data-group="produce" data-name="fresh fruits" href="#">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Lush arrangement of organic ripe fruits including sliced pink pitaya, golden mango, sweet pomegranates, and crisp green apples resting on clean linen under warm morning natural lighting. Fresh Nature eco-conscious aesthetic, saturated natural tones and soft shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQzsbUCDFGjTp2cl6J57cEbGNZe3q1JFiSMb4w0TS9jfGCSHM_W4bn_3CxSwU3yQs9BiFJWYQdUX1-gPrQK9VhuUgxzQOsPjEzST2DP1r7mxoD7y_uofBcbPUXTj5M6o3QoyZHJfIRhKPtYY3qtKCWHRx3nMNZhuUiWqgOHzjX-tXoii5vAyBQk6MyuvfpVYjIvxyem2eDQ8NaPQ2mTiEaLvO4sP3DsI-mbRphzkPg"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold shadow-sm">
+          32+ Items
+        </div>
+</div>
+<div class="p-3 flex flex-col flex-1 justify-between gap-2">
+<div>
+<h2 class="font-title-md text-[16px] leading-tight text-primary font-semibold group-hover:text-secondary transition-colors">
+            Fresh Fruits
+          </h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-1 mt-0.5">
+            Tree-ripened &amp; orchard-fresh
+          </p>
+</div>
+<div class="flex items-center justify-between text-secondary group-hover:text-primary pt-1">
+<span class="font-label-sm text-label-sm font-semibold tracking-wide">Explore</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+<!-- Category 2: Fresh Vegetables -->
+<a class="category-card group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_rgba(35,75,53,0.05)] active:scale-[0.98] transition-transform duration-150" data-group="produce" data-name="fresh vegetables" href="#">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Vibrant heap of freshly harvested organic farm vegetables including tender heirloom carrots with green tops, emerald broccoli crowns, sweet bell peppers, and crisp spinach leaves coated in tiny dew droplets on a light cream rustic background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEsdC42wUKXtkzdou3vyc5NWO94h5V8QO4XuI_y78RqGtSnEXUADXUdMlKF1-ewWlNETMr6Qc9QgAzmyDxn5dBmSZfUnGDkcRMiLUP5jHH6qFn72JQb0ZStvewGEWn_aZ61W3LACgxWiEySbv0yH2xN1b2I8_aVMrb4QWqIIkyx7xkInJ-2YMA7acahbPJKk7B45_2jyjdV4EU-PJWsS2q18vW8gmn7jDT4pNFh4qZ"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold shadow-sm">
+          45+ Items
+        </div>
+</div>
+<div class="p-3 flex flex-col flex-1 justify-between gap-2">
+<div>
+<h2 class="font-title-md text-[16px] leading-tight text-primary font-semibold group-hover:text-secondary transition-colors">
+            Fresh Vegetables
+          </h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-1 mt-0.5">
+            Crisp, pesticide-free harvest
+          </p>
+</div>
+<div class="flex items-center justify-between text-secondary group-hover:text-primary pt-1">
+<span class="font-label-sm text-label-sm font-semibold tracking-wide">Explore</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+<!-- Category 3: Organic Grains -->
+<a class="category-card group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_rgba(35,75,53,0.05)] active:scale-[0.98] transition-transform duration-150" data-group="pantry" data-name="organic grains" href="#">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Artisanal glass bowls filled with whole organic grains such as golden quinoa, brown basmati rice, pearl millet, and stone-ground ancient grain flour surrounded by wheat stalks on natural textured board." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaPXAmgAej8cWZW-hczIRACXBqW9FH-hODKkE7sSqaGxWBQ-UwuOjdixhKsY9Y6S65PTe2RKllANRljBi_yUW-cHQrbN-Bqu_ET-PF-ILRb3ULvUox9HWuT8Hq7sPNbDCVmJ5nwsXZth-T-Jm9sqxAepwMla1M1lMDd1XCJ-H54smRPrScH4I-VhTz7JAzwdrByJQEZHMD-RjEQOo-b7qM46on_SM4tOVXQtH9JQua"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold shadow-sm">
+          22+ Items
+        </div>
+</div>
+<div class="p-3 flex flex-col flex-1 justify-between gap-2">
+<div>
+<h2 class="font-title-md text-[16px] leading-tight text-primary font-semibold group-hover:text-secondary transition-colors">
+            Organic Grains
+          </h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-1 mt-0.5">
+            Unpolished millets &amp; flours
+          </p>
+</div>
+<div class="flex items-center justify-between text-secondary group-hover:text-primary pt-1">
+<span class="font-label-sm text-label-sm font-semibold tracking-wide">Explore</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+<!-- Category 4: Dry Fruits & Nuts -->
+<a class="category-card group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_rgba(35,75,53,0.05)] active:scale-[0.98] transition-transform duration-150" data-group="pantry" data-name="dry fruits nuts" href="#">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Top-down view of premium whole California almonds, jumbo cashews, golden Afghan raisins, and halved walnuts arranged aesthetically on a sage green ceramic dish with warm ambient lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoH939-HREyzmMvcCyNowppp5eXmtqWPlOMUl2kUn7Yax1U3ck_OeJ3_g-PB8uMNSJQoaaLesfar5CQcOCBrKsTsQN2-cQdu1P1fQOfmjF_1wAck6MNShc9yurz3qvsv23sGzPA9NXASDi9RkU4ZmjRoX-NFqx1Vv_F8wFrvXyKYq7Bd6aCD1Zp88xmcTzISwCg1loXo-rfCrKudJayKA2m3CNkxzAQSKsuT1BZmMM"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold shadow-sm">
+          28+ Items
+        </div>
+</div>
+<div class="p-3 flex flex-col flex-1 justify-between gap-2">
+<div>
+<h2 class="font-title-md text-[16px] leading-tight text-primary font-semibold group-hover:text-secondary transition-colors">
+            Dry Fruits &amp; Nuts
+          </h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-1 mt-0.5">
+            Slow-roasted, wholesome fats
+          </p>
+</div>
+<div class="flex items-center justify-between text-secondary group-hover:text-primary pt-1">
+<span class="font-label-sm text-label-sm font-semibold tracking-wide">Explore</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+<!-- Category 5: Healthy Snacks -->
+<a class="category-card group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_rgba(35,75,53,0.05)] active:scale-[0.98] transition-transform duration-150" data-group="pantry" data-name="healthy snacks" href="#">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Ceramic bowl brimming with roasted makhana fox nuts seasoned with pink Himalayan salt, baked vegetable crisps, and whole grain crackers against a warm terracotta and cream minimalist studio background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUJUB_qrSY0i860E_lDBTcDQjtG33YSG4l1kQkDZExJKBMWVXSVS1fMUDQHcRFap36IPSQeI4oVTEHJxrAxyJc8jwpNrKrmZA4_AK_0qF1o6t6iYOtuhj4H-bTNO1PYA9XJzGQyoUOm5BepqRxqvBcVaZw8CNG0eeanJZ6V2VTbtWRWvt2qsAFG5ehaHWelZW0MNbebIqkOpRT1_RCZVfPofvfe2Yp7jRO-FJdk4WV"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold shadow-sm">
+          36+ Items
+        </div>
+</div>
+<div class="p-3 flex flex-col flex-1 justify-between gap-2">
+<div>
+<h2 class="font-title-md text-[16px] leading-tight text-primary font-semibold group-hover:text-secondary transition-colors">
+            Healthy Snacks
+          </h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-1 mt-0.5">
+            Baked, popped &amp; guilt-free
+          </p>
+</div>
+<div class="flex items-center justify-between text-secondary group-hover:text-primary pt-1">
+<span class="font-label-sm text-label-sm font-semibold tracking-wide">Explore</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+<!-- Category 6: Seeds & Superfoods -->
+<a class="category-card group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_rgba(35,75,53,0.05)] active:scale-[0.98] transition-transform duration-150" data-group="nutrition" data-name="seeds superfoods" href="#">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Wooden spoons holding glossy black chia seeds, shelled pumpkin pepitas, flaxseeds, and vibrant green spirulina powder with natural earthy daylight and minimal organic styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLN1cp7DEPTMribne5nyOhj1Q6p7x_BMIQbMaOaPG2ZANrNnILWfGclG2KQm9oVONcnowpLl1XzX4ISbKiDdcQOYI647T2REv4OUtMGHCj7RPsdzgcWkeW__QzZYvlHaZrKQ3TMX2JrRHJTaspe8ZLgpnVmt4WdUK_LtztjqKoRuVVbDimnoAMUZik3E14Gc_28h6OYobak-dnTajbhaYp7tBUILaA79UmV7XndWLx"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold shadow-sm">
+          19+ Items
+        </div>
+</div>
+<div class="p-3 flex flex-col flex-1 justify-between gap-2">
+<div>
+<h2 class="font-title-md text-[16px] leading-tight text-primary font-semibold group-hover:text-secondary transition-colors">
+            Seeds &amp; Superfoods
+          </h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-1 mt-0.5">
+            Chia, flax &amp; vital boosters
+          </p>
+</div>
+<div class="flex items-center justify-between text-secondary group-hover:text-primary pt-1">
+<span class="font-label-sm text-label-sm font-semibold tracking-wide">Explore</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+<!-- Category 7: Protein Foods -->
+<a class="category-card group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_rgba(35,75,53,0.05)] active:scale-[0.98] transition-transform duration-150" data-group="nutrition" data-name="protein foods" href="#">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="High protein plant-based ingredients featuring freshly cubed organic artisanal tofu, country paneer, edamame beans in shell, and sprouted lentils arranged neatly on a light sage stone board." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCb1aS_CVIAla1nHljeoEhE_jt7Acxp1r2Q30uCSkrKnRsyA5dThKGCHPmCY3sQ5-rpf9Db5S0Mp7F6WRAsvH_qkMAEOOawa-U24sYb8nZTGb0Tco_zN-HLxT_wFaI-Ih3nRfdWjiF-uVG5qV1ioe3-l-2VrquNxeXAtDnw-Ne1PFSTSwINAUjkLDxbn_wWtZCEWVizCtLuogLUSb6U18axGJKk49xzm_Gb__0-mvdk"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold shadow-sm">
+          15+ Items
+        </div>
+</div>
+<div class="p-3 flex flex-col flex-1 justify-between gap-2">
+<div>
+<h2 class="font-title-md text-[16px] leading-tight text-primary font-semibold group-hover:text-secondary transition-colors">
+            Protein Foods
+          </h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-1 mt-0.5">
+            Fresh tofu, paneer &amp; tempeh
+          </p>
+</div>
+<div class="flex items-center justify-between text-secondary group-hover:text-primary pt-1">
+<span class="font-label-sm text-label-sm font-semibold tracking-wide">Explore</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+<!-- Category 8: Natural Beverages -->
+<a class="category-card group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_rgba(35,75,53,0.05)] active:scale-[0.98] transition-transform duration-150" data-group="produce" data-name="natural beverages" href="#">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Frosted glass bottles of colorful cold-pressed juices including vibrant carrot ginger, green detox celery and apple, and ruby beetroot elixir with fresh condensation and mint leaves." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUsR9u49zAByfAYrnGmvFZn9Zuux2tiQHsOf0w6WTSqW_6mBnUOgiuHSY6vGhXzDCmSNa2fayba8luTP4ks8LoXS4Gc8MrTP3PzIJFb5psSTwZKNFsbaTd2eEwuQ3zQQngPGyp1bexrJcRqP5snMqMYXgu6Vxe5iMKmZr6V0qk9C2V3fh3qN6IWG69NLqHjGPybpuunG7fyHCy1Mc_A0MpaceUVyBQOCJcZJdvmO4d"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold shadow-sm">
+          16+ Items
+        </div>
+</div>
+<div class="p-3 flex flex-col flex-1 justify-between gap-2">
+<div>
+<h2 class="font-title-md text-[16px] leading-tight text-primary font-semibold group-hover:text-secondary transition-colors">
+            Natural Beverages
+          </h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-1 mt-0.5">
+            Cold-pressed &amp; kombuchas
+          </p>
+</div>
+<div class="flex items-center justify-between text-secondary group-hover:text-primary pt-1">
+<span class="font-label-sm text-label-sm font-semibold tracking-wide">Explore</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+</div>
+<!-- Empty search state -->
+<div class="hidden flex-col items-center justify-center py-10 px-4 text-center" id="noResultsState">
+<div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center text-outline mb-3">
+<span class="material-symbols-outlined text-3xl">sentiment_dissatisfied</span>
+</div>
+<p class="font-title-md text-title-md text-primary font-semibold">No categories match your search</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Try keywords like “fruits”, “grains”, “snacks” or reset the filter.</p>
+<button class="mt-4 px-4 py-2 rounded-xl bg-primary text-on-primary font-label-sm text-label-sm font-medium shadow-sm" id="resetSearchBtn">
+      Show All Categories
+    </button>
+</div>
+<!-- Bottom Promo Banner -->
+<div class="relative overflow-hidden rounded-xl bg-primary text-on-primary p-4 shadow-[0_8px_20px_rgba(35,75,53,0.12)] mt-2">
+<div class="absolute -right-4 -bottom-6 w-24 h-24 rounded-full bg-surface-tint/30 pointer-events-none blur-xl"></div>
+<div class="relative flex items-center justify-between gap-3">
+<div class="flex items-start gap-3 min-w-0">
+<div class="w-10 h-10 rounded-lg bg-on-tertiary-container/20 text-on-tertiary-container flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]">redeem</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="font-title-md text-[15px] font-semibold tracking-tight text-white leading-tight">
+              Get 20% OFF
+            </span>
+<span class="px-1.5 py-0.5 rounded bg-on-tertiary-container text-tertiary font-label-sm text-[10px] font-bold tracking-wider uppercase">
+              First Order
+            </span>
+</div>
+<p class="font-label-sm text-[12px] text-surface-container-high leading-snug mt-0.5">
+            Use code <span class="font-bold text-white tracking-wider">FRESH20</span> at checkout
+          </p>
+</div>
+</div>
+<button class="shrink-0 px-3 py-1.5 rounded-lg bg-surface-container-lowest text-primary hover:bg-secondary-container active:scale-95 transition-all font-label-sm text-label-sm font-semibold flex items-center gap-1 shadow-sm" id="copyCouponBtn">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span>Copy</span>
+</button>
+</div>
+</div>
+<!-- Trust Badges Strip -->
+<div class="grid grid-cols-3 gap-2 pt-2">
+<div class="flex flex-col items-center text-center p-2 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-secondary text-[20px] mb-1">eco</span>
+<span class="font-label-sm text-[11px] font-semibold text-primary">100% Organic</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Certified farm source</span>
+</div>
+<div class="flex flex-col items-center text-center p-2 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-secondary text-[20px] mb-1">bolt</span>
+<span class="font-label-sm text-[11px] font-semibold text-primary">Quick Dispatch</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Same-day harvest</span>
+</div>
+<div class="flex flex-col items-center text-center p-2 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-secondary text-[20px] mb-1">verified</span>
+<span class="font-label-sm text-[11px] font-semibold text-primary">Zero Chemicals</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Naturally cultivated</span>
+</div>
+</div>
+</div>
+<script>
+  (function initCategoryInteractive() {
+    // 1. Sync Active Bottom Nav item to Categories (Screen 4)
+    const navLinks = document.querySelectorAll('nav a[data-path]');
+    navLinks.forEach((link) => {
+      const isCategories = link.getAttribute('data-path') === 'categories';
+      if (isCategories) {
+        link.classList.remove('text-on-surface-variant');
+        link.classList.add('text-primary', 'font-semibold');
+      } else {
+        link.classList.remove('text-primary', 'font-semibold');
+        link.classList.add('text-on-surface-variant');
+      }
+    });
+
+    // 2. Search & Filtering Logic
+    const searchInput = document.getElementById('categorySearchInput');
+    const clearBtn = document.getElementById('clearSearchBtn');
+    const resetBtn = document.getElementById('resetSearchBtn');
+    const categoryCards = document.querySelectorAll('.category-card');
+    const noResultsState = document.getElementById('noResultsState');
+    const categoryGrid = document.getElementById('categoryGrid');
+    const filterChips = document.querySelectorAll('.filter-chip');
+
+    let currentFilter = 'all';
+
+    function filterItems() {
+      const query = (searchInput.value || '').trim().toLowerCase();
+      let visibleCount = 0;
+
+      categoryCards.forEach((card) => {
+        const name = card.getAttribute('data-name') || '';
+        const group = card.getAttribute('data-group') || '';
+        const matchesQuery = !query || name.includes(query);
+        const matchesGroup = currentFilter === 'all' || group === currentFilter;
+
+        if (matchesQuery && matchesGroup) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      if (visibleCount === 0) {
+        noResultsState.classList.remove('hidden');
+        noResultsState.classList.add('flex');
+        categoryGrid.classList.add('hidden');
+      } else {
+        noResultsState.classList.add('hidden');
+        noResultsState.classList.remove('flex');
+        categoryGrid.classList.remove('hidden');
+      }
+
+      if (query.length > 0) {
+        clearBtn.classList.remove('hidden');
+      } else {
+        clearBtn.classList.add('hidden');
+      }
+    }
+
+    if (searchInput) {
+      searchInput.addEventListener('input', filterItems);
+    }
+
+    if (clearBtn) {
+      clearBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        filterItems();
+        searchInput.focus();
+      });
+    }
+
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        currentFilter = 'all';
+        filterChips.forEach(chip => {
+          if (chip.getAttribute('data-filter') === 'all') {
+            chip.classList.add('bg-primary', 'text-on-primary');
+            chip.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+          } else {
+            chip.classList.remove('bg-primary', 'text-on-primary');
+            chip.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+          }
+        });
+        filterItems();
+      });
+    }
+
+    // Filter Chips Event
+    filterChips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        filterChips.forEach(c => {
+          c.classList.remove('bg-primary', 'text-on-primary');
+          c.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+        });
+        chip.classList.add('bg-primary', 'text-on-primary');
+        chip.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+        currentFilter = chip.getAttribute('data-filter');
+        filterItems();
+      });
+    });
+
+    // 3. Coupon Copy Feedback
+    const copyCouponBtn = document.getElementById('copyCouponBtn');
+    if (copyCouponBtn) {
+      copyCouponBtn.addEventListener('click', () => {
+        navigator.clipboard?.writeText('FRESH20').catch(() => {});
+        const originalContent = copyCouponBtn.innerHTML;
+        copyCouponBtn.innerHTML = `
+          <span class="material-symbols-outlined text-[16px] text-secondary">check</span>
+          <span class="text-secondary font-bold">Copied!</span>
+        `;
+        copyCouponBtn.classList.add('bg-secondary-container');
+        setTimeout(() => {
+          copyCouponBtn.innerHTML = originalContent;
+          copyCouponBtn.classList.remove('bg-secondary-container');
+        }, 1800);
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(35,75,53,0.05)]" data-active-classes="text-primary font-semibold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-14 rounded-xl text-on-surface-variant hover:text-primary transition-all" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-[11px]">Home</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-14 rounded-xl text-on-surface-variant hover:text-primary transition-all" data-path="categories" href="#"><span class="material-symbols-outlined text-[24px]">grid_view</span><span class="font-label-sm text-[11px]">Categories</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-14 rounded-xl text-on-surface-variant hover:text-primary transition-all" data-path="wishlist" href="#"><span class="material-symbols-outlined text-[24px]">favorite</span><span class="font-label-sm text-[11px]">Wishlist</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-14 rounded-xl text-on-surface-variant hover:text-primary transition-all relative" data-path="cart" href="#"><div class="relative leading-none"><span class="material-symbols-outlined text-[24px]">shopping_bag</span><span class="absolute -top-1 -right-2 w-3.5 h-3.5 rounded-full bg-primary text-on-primary font-label-sm text-[9px] leading-none flex items-center justify-center font-bold">3</span></div><span class="font-label-sm text-[11px]">Cart</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-14 rounded-xl text-on-surface-variant hover:text-primary transition-all" data-path="profile" href="#"><span class="material-symbols-outlined text-[24px]">person</span><span class="font-label-sm text-[11px]">Profile</span></a></div></nav></body></html>

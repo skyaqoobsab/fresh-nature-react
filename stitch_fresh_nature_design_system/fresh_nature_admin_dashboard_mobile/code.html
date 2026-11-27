@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Poppins:wght@600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary-container": "#e8a249", "outline-variant": "#c1c8c1", "surface-container-lowest": "#ffffff", "tertiary": "#432700", "on-tertiary": "#ffffff", "inverse-primary": "#a5d1b3", "surface-container": "#f0eee5", "primary": "#093420", "inverse-surface": "#30312b", "on-tertiary-fixed-variant": "#663e00", "on-primary-container": "#8fba9e", "tertiary-fixed": "#ffddb9", "surface-dim": "#dcdad1", "error-container": "#ffdad6", "primary-container": "#234b35", "error": "#ba1a1a", "background": "#fbf9f0", "secondary-container": "#b9edb0", "surface-variant": "#e4e3da", "outline": "#717972", "on-background": "#1b1c17", "surface-container-low": "#f6f4eb", "primary-fixed-dim": "#a5d1b3", "secondary": "#3b6938", "on-secondary": "#ffffff", "on-secondary-container": "#3f6d3c", "on-primary-fixed": "#002111", "tertiary-fixed-dim": "#ffb962", "surface-tint": "#3e674f", "on-error-container": "#93000a", "on-tertiary-fixed": "#2b1700", "on-secondary-fixed": "#002203", "surface-bright": "#fbf9f0", "on-surface-variant": "#414943", "surface-container-high": "#eae8df", "on-surface": "#1b1c17", "on-secondary-fixed-variant": "#235023", "surface-container-highest": "#e4e3da", "secondary-fixed-dim": "#a1d498", "on-primary-fixed-variant": "#274f38", "inverse-on-surface": "#f3f1e8", "on-error": "#ffffff", "primary-fixed": "#c0edcf", "tertiary-container": "#613b00", "secondary-fixed": "#bcf0b3", "on-primary": "#ffffff", "surface": "#fbf9f0" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-lg": "1.5rem", "space-md": "1rem", "space-xs": "0.25rem", "gutter": "1.5rem", "margin": "1.5rem", "space-xl": "2.5rem", "space-sm": "0.5rem" }, "fontFamily": { "headline-lg": ["Poppins"], "headline-sm": ["Poppins"], "display-lg-mobile": ["Poppins"], "body-sm": ["Inter"], "label-sm": ["Inter"], "label-md": ["Inter"], "headline-lg-mobile": ["Poppins"], "body-lg": ["Inter"], "headline-md": ["Poppins"], "label-lg": ["Inter"], "body-md": ["Inter"], "title-md": ["Poppins"], "display-lg": ["Poppins"] }, "fontSize": { "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "headline-sm": ["22px", { "lineHeight": "28px", "fontWeight": "600" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "500" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }], "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }] } } } }</script><style>@layer base{html,body{margin:0;padding:0;background-color:#fbf9f0;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 0.5rem);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface text-on-surface font-body-md antialiased min-h-full flex flex-col"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-space-md flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><button aria-label="Open Admin Drawer" class="w-11 h-11 rounded-xl flex items-center justify-center text-on-surface hover:bg-surface-container active:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[24px]">menu</span></button><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary text-[22px]">eco</span><div class="flex flex-col"><span class="font-title-md text-label-md leading-none text-primary">Fresh Nature</span><span class="font-label-sm text-[10px] tracking-wide uppercase text-on-surface-variant font-medium">Admin Portal</span></div></div></div><div class="flex items-center gap-space-xs"><button class="h-9 px-space-sm rounded-full bg-secondary-container text-on-secondary-container font-label-sm flex items-center gap-1 active:scale-95 transition-all"><span class="material-symbols-outlined text-[16px]">date_range</span><span>Today</span></button><button aria-label="Notifications" class="relative w-11 h-11 rounded-xl flex items-center justify-center text-on-surface hover:bg-surface-container active:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-error ring-2 ring-surface"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col flex-1 w-full bg-surface pt-16 pb-28"><div class="flex flex-col w-full px-space-md py-space-sm gap-space-lg">
+<!-- Top Hub Subheader & Status Pill -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Navi Mumbai Central Hub</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-container/60 px-2 py-0.5 rounded-full font-medium">Live Feed</span>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-xl flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0">ac_unit</span>
+<p class="font-label-md text-label-md text-primary font-medium truncate">
+          Cold-Chain Dispatches On Schedule
+        </p>
+</div>
+<span class="material-symbols-outlined text-outline text-[18px] shrink-0 ml-1">verified</span>
+</div>
+<!-- Quick Search Bar -->
+<div class="relative w-full mt-1">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full h-11 pl-10 pr-10 rounded-xl bg-surface-container-lowest text-on-surface font-body-sm text-body-sm shadow-sm focus:outline-none placeholder:text-outline/70" placeholder="Search orders, SKUs, drivers..." type="text"/>
+<button aria-label="Scan barcode" class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[18px]">barcode_scanner</span>
+</button>
+</div>
+<!-- Quick Date Range Filter Pills -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar pt-1 -mx-space-md px-space-md">
+<button class="h-8 px-3 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-semibold shrink-0 active:scale-95 transition-transform shadow-sm flex items-center gap-1">
+<span>Today</span>
+</button>
+<button class="h-8 px-3 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm font-medium shrink-0 shadow-sm active:scale-95 transition-transform">
+        Last 7 Days
+      </button>
+<button class="h-8 px-3 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm font-medium shrink-0 shadow-sm active:scale-95 transition-transform">
+        October (Month)
+      </button>
+<button class="h-8 px-3 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm font-medium shrink-0 shadow-sm active:scale-95 transition-transform flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">tune</span>
+<span>Custom</span>
+</button>
+</div>
+</div>
+<!-- Responsive 2x2 Metric Cards (INR) -->
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Revenue -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Total Revenue</span>
+<div class="w-7 h-7 rounded-lg bg-secondary-container/70 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[16px]">currency_rupee</span>
+</div>
+</div>
+<div>
+<div class="font-title-md text-title-md text-primary font-semibold tracking-tight">₹24.85 L</div>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-secondary text-[14px] font-bold">trending_up</span>
+<span class="font-label-sm text-[11px] text-secondary font-medium">+18.4%</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant/70">vs Sep</span>
+</div>
+</div>
+</div>
+<!-- Orders -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Total Orders</span>
+<div class="w-7 h-7 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+</div>
+</div>
+<div>
+<div class="font-title-md text-title-md text-primary font-semibold tracking-tight">3,428</div>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-secondary text-[14px] font-bold">trending_up</span>
+<span class="font-label-sm text-[11px] text-secondary font-medium">+12.1%</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant/70">MoM</span>
+</div>
+</div>
+</div>
+<!-- Active Customers -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Customers</span>
+<div class="w-7 h-7 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">group</span>
+</div>
+</div>
+<div>
+<div class="font-title-md text-title-md text-primary font-semibold tracking-tight">18.9 K</div>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-secondary text-[14px] font-bold">trending_up</span>
+<span class="font-label-sm text-[11px] text-secondary font-medium">+8.6%</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant/70">new 420</span>
+</div>
+</div>
+</div>
+<!-- Low Stock -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Stock Alerts</span>
+<div class="w-7 h-7 rounded-lg bg-error-container flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-[16px]">inventory</span>
+</div>
+</div>
+<div>
+<div class="font-title-md text-title-md text-error font-semibold tracking-tight">12 SKUs</div>
+<div class="flex items-center gap-1 mt-1">
+<span class="font-label-sm text-[10px] text-error font-medium bg-error-container/80 px-1.5 py-0.5 rounded">Action Req</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant/70">3 urgent</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Mobile-Friendly Sales Trend Chart Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Revenue Velocity</span>
+<h2 class="font-title-md text-title-md text-primary font-semibold">₹24.85 Lakhs</h2>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container/80 text-on-secondary-container font-label-sm text-[11px] font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">calendar_today</span>
+        October
+      </span>
+</div>
+<!-- Scaled Mobile Inline SVG Area Chart -->
+<div class="w-full h-36 pt-2">
+<svg class="w-full h-full overflow-visible" fill="none" viewbox="0 0 340 120" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="areaGrad" x1="0" x2="0" y1="0" y2="120">
+<stop stop-color="#234b35" stop-opacity="0.22"></stop>
+<stop offset="1" stop-color="#234b35" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Horizontal Guide Gridlines -->
+<line stroke="#f0eee5" stroke-dasharray="3 3" stroke-width="1" x1="0" x2="340" y1="30" y2="30"></line>
+<line stroke="#f0eee5" stroke-dasharray="3 3" stroke-width="1" x1="0" x2="340" y1="70" y2="70"></line>
+<line stroke="#f0eee5" stroke-width="1" x1="0" x2="340" y1="105" y2="105"></line>
+<!-- Filled Gradient Path -->
+<path d="M 10 98 C 45 92, 60 78, 90 70 C 125 62, 140 48, 175 42 C 210 36, 230 65, 260 48 C 290 32, 310 20, 330 14 L 330 105 L 10 105 Z" fill="url(#areaGrad)"></path>
+<!-- Line Path -->
+<path d="M 10 98 C 45 92, 60 78, 90 70 C 125 62, 140 48, 175 42 C 210 36, 230 65, 260 48 C 290 32, 310 20, 330 14" stroke="#234b35" stroke-linecap="round" stroke-width="3"></path>
+<!-- Dynamic Indicator Markers -->
+<circle cx="90" cy="70" fill="#ffffff" r="3.5" stroke="#234b35" stroke-width="2"></circle>
+<circle cx="175" cy="42" fill="#ffffff" r="3.5" stroke="#234b35" stroke-width="2"></circle>
+<circle cx="260" cy="48" fill="#ffffff" r="3.5" stroke="#234b35" stroke-width="2"></circle>
+<!-- Peak marker with pulse -->
+<circle cx="330" cy="14" fill="#3b6938" fill-opacity="0.25" r="6"></circle>
+<circle cx="330" cy="14" fill="#234b35" r="4"></circle>
+</svg>
+<!-- X-axis labels -->
+<div class="flex justify-between text-on-surface-variant font-label-sm text-[11px] px-2 pt-1 font-medium">
+<span>Week 1</span>
+<span>Week 2</span>
+<span>Week 3</span>
+<span class="text-primary font-semibold">Week 4 (Peak)</span>
+</div>
+</div>
+<!-- Metrics Summary Pill Strip -->
+<div class="bg-surface-container-low px-space-sm py-2 rounded-lg flex items-center justify-between text-on-surface font-label-sm text-[11px]">
+<div class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="text-on-surface-variant">Daily Avg:</span>
+<span class="font-semibold text-primary">₹82,850</span>
+</div>
+<div class="h-3 w-px bg-surface-dim"></div>
+<div class="flex items-center gap-1.5">
+<span class="text-on-surface-variant">Avg Order (AOV):</span>
+<span class="font-semibold text-primary">₹725</span>
+</div>
+</div>
+</div>
+<!-- Quick Action Shortcuts Strip -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-label-lg text-primary font-semibold">Operational Actions</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">5 Shortcuts</span>
+</div>
+<div class="flex items-center gap-2.5 overflow-x-auto no-scrollbar -mx-space-md px-space-md pb-1">
+<!-- Shortcut 1 -->
+<button class="min-w-[130px] h-12 px-3 rounded-xl bg-primary text-on-primary font-label-md text-label-md flex items-center gap-2 active:scale-95 transition-all shadow-sm shrink-0">
+<div class="w-7 h-7 rounded-lg bg-surface-container-lowest/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</div>
+<span class="font-medium whitespace-nowrap">Add Product</span>
+</button>
+<!-- Shortcut 2 -->
+<button class="min-w-[130px] h-12 px-3 rounded-xl bg-surface-container-lowest text-primary font-label-md text-label-md flex items-center gap-2 active:scale-95 transition-all shadow-sm shrink-0">
+<div class="w-7 h-7 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">inventory_2</span>
+</div>
+<span class="font-medium whitespace-nowrap">Manage Stock</span>
+</button>
+<!-- Shortcut 3 -->
+<button class="min-w-[130px] h-12 px-3 rounded-xl bg-surface-container-lowest text-primary font-label-md text-label-md flex items-center gap-2 active:scale-95 transition-all shadow-sm shrink-0 relative">
+<div class="w-7 h-7 rounded-lg bg-error-container/60 flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-[18px]">pending_actions</span>
+</div>
+<span class="font-medium whitespace-nowrap">Pending (76)</span>
+</button>
+<!-- Shortcut 4 -->
+<button class="min-w-[120px] h-12 px-3 rounded-xl bg-surface-container-lowest text-on-surface font-label-md text-label-md flex items-center gap-2 active:scale-95 transition-all shadow-sm shrink-0">
+<div class="w-7 h-7 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+</div>
+<span class="font-medium whitespace-nowrap">Export Data</span>
+</button>
+<!-- Shortcut 5 -->
+<button class="min-w-[130px] h-12 px-3 rounded-xl bg-surface-container-lowest text-on-surface font-label-md text-label-md flex items-center gap-2 active:scale-95 transition-all shadow-sm shrink-0">
+<div class="w-7 h-7 rounded-lg bg-surface-container flex items-center justify-center text-tertiary-container">
+<span class="material-symbols-outlined text-[18px]">loyalty</span>
+</div>
+<span class="font-medium whitespace-nowrap">Promo Code</span>
+</button>
+</div>
+</div>
+<!-- Recent Live Orders Section -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<h3 class="font-title-md text-title-md text-primary font-semibold">Recent Orders</h3>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-[11px] font-medium">3,428 Total</span>
+</div>
+<a class="font-label-sm text-label-sm text-secondary font-semibold flex items-center gap-0.5" href="#">
+<span>View All</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<!-- Order Card 1: Out for Delivery -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-2.5 active:bg-surface-container-low transition-colors">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<div class="w-10 h-10 rounded-xl bg-secondary-container/40 flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]">two_wheeler</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-title-md text-label-lg text-primary font-semibold truncate">Priya Sharma</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant bg-surface-container px-1 rounded">Prime</span>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant">#FN-8492049 • Bandra West</span>
+</div>
+</div>
+<span class="font-label-sm text-[11px] bg-secondary-container text-on-secondary-container font-semibold px-2 py-0.5 rounded-full shrink-0 flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-ping"></span>
+          Out for Delivery
+        </span>
+</div>
+<div class="flex items-center gap-2 py-1 px-2 rounded-lg bg-surface-container-low text-on-surface-variant font-body-sm text-[12px]">
+<span class="material-symbols-outlined text-[16px] text-secondary">local_florist</span>
+<span class="truncate">3 items: Shimla Crisp Apples, Raw Almonds, Hass Avocado</span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-sm text-[12px]">
+<span class="material-symbols-outlined text-[14px]">account_balance_wallet</span>
+<span>UPI (PhonePe)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-title-md text-label-lg text-primary font-semibold">₹1,077</span>
+<button aria-label="Order Details" class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Order Card 2: Delivered -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-2.5 active:bg-surface-container-low transition-colors">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<div class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">task_alt</span>
+</div>
+<div class="min-w-0">
+<span class="font-title-md text-label-lg text-primary font-semibold truncate block">Rahul Mehta</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">#FN-8492048 • Vashi Sector 17</span>
+</div>
+</div>
+<span class="font-label-sm text-[11px] bg-surface-container-highest text-primary font-semibold px-2 py-0.5 rounded-full shrink-0">
+          Delivered 14:15
+        </span>
+</div>
+<div class="flex items-center gap-2 py-1 px-2 rounded-lg bg-surface-container-low text-on-surface-variant font-body-sm text-[12px]">
+<span class="material-symbols-outlined text-[16px] text-secondary">eco</span>
+<span class="truncate">5 items: Cold-Pressed Sesame Oil, Raw Honey, Baby Greens...</span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-sm text-[12px]">
+<span class="material-symbols-outlined text-[14px]">credit_card</span>
+<span>HDFC Visa •• 4910</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-title-md text-label-lg text-primary font-semibold">₹2,450</span>
+<button aria-label="Order Details" class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Order Card 3: Processing -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-2.5 active:bg-surface-container-low transition-colors">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed/40 flex items-center justify-center text-tertiary-container shrink-0">
+<span class="material-symbols-outlined text-[20px]">sync</span>
+</div>
+<div class="min-w-0">
+<span class="font-title-md text-label-lg text-primary font-semibold truncate block">Aditi Rao</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">#FN-8492047 • Kharghar Phase 2</span>
+</div>
+</div>
+<span class="font-label-sm text-[11px] bg-tertiary-fixed text-on-tertiary-fixed-variant font-semibold px-2 py-0.5 rounded-full shrink-0">
+          Packing
+        </span>
+</div>
+<div class="flex items-center gap-2 py-1 px-2 rounded-lg bg-surface-container-low text-on-surface-variant font-body-sm text-[12px]">
+<span class="material-symbols-outlined text-[16px] text-secondary">nutrition</span>
+<span class="truncate">2 items: Alphonso Mango Pulp (Tin), Roasted Cashews</span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-sm text-[12px]">
+<span class="material-symbols-outlined text-[14px]">smartphone</span>
+<span>Google Pay</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-title-md text-label-lg text-primary font-semibold">₹890</span>
+<button aria-label="Order Details" class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Low Stock Warnings Section -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-error-container flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+</div>
+<div>
+<h3 class="font-title-md text-label-lg text-primary font-semibold">Stock Warnings</h3>
+<p class="font-label-sm text-[11px] text-error font-medium">3 SKUs at critical replenishment limit</p>
+</div>
+</div>
+<button class="font-label-sm text-[11px] text-primary font-semibold bg-surface-container px-2.5 py-1 rounded-full">
+        Replenish All
+      </button>
+</div>
+<!-- SKU Items List -->
+<div class="flex flex-col gap-2 pt-1">
+<!-- Item 1 -->
+<div class="flex items-center justify-between py-2 px-2.5 bg-surface-container-low rounded-lg gap-2">
+<div class="w-10 h-10 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Close up photography of glass jar with golden wild organic forest honey, warm studio lighting with rustic wooden background, fresh organic groceries aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1H_efHi3f9We0HUUXGwRQhf3VqVSkkZVBzqwtreXyJ2IZqgN3UkSuVpfvGKPj_sCsSFBXfn6OOBAch9A6Ok2YfrIW_JSaAQhiqdDcR9XkjtTP4IDRb23xbe9E3wp5IZdhkc-xwlEdceiFpDP0D1KhuK_N3nyEJZAjyp_scBwcnTYLbLqZRiP3-o_gnAI-6LAmUoy_ttcYBdO8RGlAhEsZZVDiGJ29NF9Q3G9AH8RG"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="font-label-md text-label-md text-primary font-semibold truncate">Wild Organic Honey 500g</div>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-label-sm text-[11px] text-error font-semibold">4 units left</span>
+<span class="text-outline text-[10px]">• Min: 25</span>
+</div>
+</div>
+<button class="h-8 px-3 rounded-lg bg-primary text-on-primary font-label-sm text-[11px] font-semibold active:scale-95 transition-all shadow-sm shrink-0">
+          Quick Order
+        </button>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center justify-between py-2 px-2.5 bg-surface-container-low rounded-lg gap-2">
+<div class="w-10 h-10 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Fresh vibrant green hydroponic baby spinach leaves packed in eco-friendly container, farm fresh organic grocery lighting, bright and crisp aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgnEjBxMiYJ1ZOKIiJr_1HW6OZhqPxoNM3k1S1n-NC3O3s4smRhA9BejVt2LJ3MxKwFAyBU5nN_l22AuFlbu_lUwpP3E0BIJARe5EKrnN7sPgtQvMd3_87K7ZrxK-7WNkp1vG6YXmJW2PBHuT9lyBwz5amBcXTTE123NeQmlwNMCzpksb2YeffRd6IGGxC_7GPPF00xcMJFkTjuwI3jQ0YXJ6QlsKWsHP5f0FXQhuX"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="font-label-md text-label-md text-primary font-semibold truncate">Hydroponic Baby Spinach 250g</div>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-label-sm text-[11px] text-error font-semibold">7 units left</span>
+<span class="text-outline text-[10px]">• Min: 30</span>
+</div>
+</div>
+<button class="h-8 px-3 rounded-lg bg-primary text-on-primary font-label-sm text-[11px] font-semibold active:scale-95 transition-all shadow-sm shrink-0">
+          Quick Order
+        </button>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center justify-between py-2 px-2.5 bg-surface-container-low rounded-lg gap-2">
+<div class="w-10 h-10 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Rich golden alphonso mango puree pulp tin packaging with fresh cut juicy mango slices beside it, vibrant warm farm produce photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtiOO6PM5fZYvN4KAcaBLtNtEm1SVuHKeaQJmHqHV3NGvE-3NSOGdByu5Tx9KWWhp_Nk8zdWXKrn1iCVd3KbaNKN3rTZhBu4LIGi4eXBtPkU8ebNihrZHaIFgXMYAFTsZcSA0wNevUwZDJ5GVCEFOXeEM2r51K3YT4qyv41WFyeXBA2W5EXXv5I2886JAmHytXn9oQqCFJO96dDrmYu6NbwT9WvjT2j2Vx8gKUFJEC"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="font-label-md text-label-md text-primary font-semibold truncate">Alphonso Mango Pulp 850g</div>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-label-sm text-[11px] text-on-tertiary-container font-semibold">11 units left</span>
+<span class="text-outline text-[10px]">• Min: 20</span>
+</div>
+</div>
+<button class="h-8 px-3 rounded-lg bg-surface-container text-primary font-label-sm text-[11px] font-semibold active:scale-95 transition-all shrink-0">
+          Quick Order
+        </button>
+</div>
+</div>
+</div>
+<!-- Live Customer & Delivery Dispatch Activity Feed -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">rss_feed</span>
+<h3 class="font-title-md text-label-lg text-primary font-semibold">Real-Time Hub Activity</h3>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant">Live stream</span>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Activity 1 -->
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center text-secondary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">electric_moped</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="font-body-sm text-[13px] text-on-surface leading-tight">
+<span class="font-semibold text-primary">Ramesh K. (EV-08)</span> departed for Nerul Sector 4 batch.
+          </p>
+<span class="font-label-sm text-[11px] text-on-surface-variant">2 mins ago • 6 drops</span>
+</div>
+</div>
+<!-- Activity 2 -->
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed-variant shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">star</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="font-body-sm text-[13px] text-on-surface leading-tight">
+<span class="font-semibold text-primary">Priya S.</span> rated order #FN-8492031 <span class="font-semibold text-primary">5 Stars</span>: "Crisp avocados, very fresh!"
+          </p>
+<span class="font-label-sm text-[11px] text-on-surface-variant">8 mins ago</span>
+</div>
+</div>
+<!-- Activity 3 -->
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">person_add</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="font-body-sm text-[13px] text-on-surface leading-tight">
+<span class="font-semibold text-primary">Kavita Verma</span> joined Fresh Nature Green Club.
+          </p>
+<span class="font-label-sm text-[11px] text-on-surface-variant">14 mins ago • Seawoods</span>
+</div>
+</div>
+</div>
+</div>
+<!-- End of Main Mobile Content slot -->
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(35,75,53,0.06)]" data-active-classes="text-primary font-semibold"><div class="h-16 px-space-xs flex items-center justify-around"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] py-1 transition-colors text-primary font-semibold" data-path="overview-dashboard" href="#"><span class="material-symbols-outlined text-[22px]">grid_view</span><span class="font-label-sm text-[11px] leading-tight">Overview</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="orders-manager" href="#"><span class="material-symbols-outlined text-[22px]">local_shipping</span><span class="font-label-sm text-[11px] leading-tight">Orders</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="inventory-catalog" href="#"><span class="material-symbols-outlined text-[22px]">inventory_2</span><span class="font-label-sm text-[11px] leading-tight">Products</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-colors relative" data-path="stock-alerts" href="#"><span class="material-symbols-outlined text-[22px]">warning</span><span class="font-label-sm text-[11px] leading-tight">Alerts</span><span class="absolute top-1.5 right-3 w-1.5 h-1.5 rounded-full bg-error"></span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="admin-more-menu" href="#"><span class="material-symbols-outlined text-[22px]">tune</span><span class="font-label-sm text-[11px] leading-tight">Menu</span></a></div></nav></body></html>

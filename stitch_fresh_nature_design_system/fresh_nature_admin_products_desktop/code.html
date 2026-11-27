@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Poppins:wght@600&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Poppins:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-tertiary-container":"#e8a249","outline-variant":"#c1c8c1","surface-container-lowest":"#ffffff","tertiary":"#432700","on-tertiary":"#ffffff","inverse-primary":"#a5d1b3","surface-container":"#f0eee5","primary":"#093420","inverse-surface":"#30312b","on-tertiary-fixed-variant":"#663e00","on-primary-container":"#8fba9e","tertiary-fixed":"#ffddb9","surface-dim":"#dcdad1","error-container":"#ffdad6","primary-container":"#234b35","error":"#ba1a1a","background":"#fbf9f0","secondary-container":"#b9edb0","surface-variant":"#e4e3da","outline":"#717972","on-background":"#1b1c17","surface-container-low":"#f6f4eb","primary-fixed-dim":"#a5d1b3","secondary":"#3b6938","on-secondary":"#ffffff","on-secondary-container":"#3f6d3c","on-primary-fixed":"#002111","tertiary-fixed-dim":"#ffb962","surface-tint":"#3e674f","on-error-container":"#93000a","on-tertiary-fixed":"#2b1700","on-secondary-fixed":"#002203","surface-bright":"#fbf9f0","on-surface-variant":"#414943","surface-container-high":"#eae8df","on-surface":"#1b1c17","on-secondary-fixed-variant":"#235023","surface-container-highest":"#e4e3da","secondary-fixed-dim":"#a1d498","on-primary-fixed-variant":"#274f38","inverse-on-surface":"#f3f1e8","on-error":"#ffffff","primary-fixed":"#c0edcf","tertiary-container":"#613b00","secondary-fixed":"#bcf0b3","on-primary":"#ffffff","surface":"#fbf9f0"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","space-md":"1rem","space-xs":"0.25rem","gutter":"1.5rem","margin":"1.5rem","space-xl":"2.5rem","space-sm":"0.5rem"},"fontFamily":{"headline-lg":["Poppins"],"headline-sm":["Poppins"],"display-lg-mobile":["Poppins"],"body-sm":["Inter"],"label-sm":["Inter"],"label-md":["Inter"],"headline-lg-mobile":["Poppins"],"body-lg":["Inter"],"headline-md":["Poppins"],"label-lg":["Inter"],"body-md":["Inter"],"title-md":["Poppins"],"display-lg":["Poppins"]},"fontSize":{"headline-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-sm":["22px",{"lineHeight":"28px","fontWeight":"600"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"600"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"label-md":["13px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"500"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-lg":["15px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"500"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"title-md":["18px",{"lineHeight":"24px","fontWeight":"600"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"600"}]}}}}</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low shadow-[0_1px_8px_rgba(35,75,53,0.06)] z-50 flex flex-col justify-between"><div class="flex flex-col flex-1 overflow-y-auto"><div class="h-20 px-space-lg flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[24px]">eco</span></div><div class="flex flex-col"><span class="font-title-md text-title-md text-primary leading-tight">Fresh Nature</span><span class="font-label-sm text-label-sm text-on-surface-variant">Backoffice Suite</span></div></div><span class="px-space-sm py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Admin</span></div><nav class="flex-1 px-space-md py-space-sm space-y-1" data-active-classes="bg-primary-container text-on-primary font-label-lg shadow-sm"><a class="flex items-center px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="fresh-nature---admin-dashboard-(desktop)" href="#">Dashboard</a><a aria-current="page" class="flex items-center px-space-md py-2.5 rounded-xl transition-colors bg-primary-container text-on-primary font-label-lg shadow-sm" data-path="fresh-nature---admin-products-(desktop)" href="#">Products</a><a class="flex items-center px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="categories" href="#">Categories</a><a class="flex items-center px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="orders" href="#">Orders</a><a class="flex items-center px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="customers" href="#">Customers</a><a class="flex items-center px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="inventory" href="#">Inventory</a><a class="flex items-center px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="coupons" href="#">Coupons</a><a class="flex items-center px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="sales-reports" href="#">Sales Reports</a><a class="flex items-center px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="settings" href="#">Settings</a></nav></div><div class="p-space-md flex flex-col gap-space-sm bg-surface-container"><div class="flex items-center gap-space-sm p-space-sm rounded-xl bg-surface-container-lowest shadow-[0_1px_8px_rgba(35,75,53,0.04)]"><div class="relative flex-shrink-0"><div class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[20px]">shield_person</span></div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-secondary ring-2 ring-surface-container-lowest"></span></div><div class="flex flex-col min-w-0 flex-1"><span class="font-label-md text-label-md text-on-surface truncate font-semibold">Ananya Deshmukh</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Head of Operations</span></div></div><a class="flex items-center justify-between px-space-md py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-error transition-colors font-label-md text-label-md" data-path="login" href="#"><span>Log Out</span><span class="material-symbols-outlined text-[18px]">logout</span></a></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-20 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(35,75,53,0.06)] z-40 px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg flex-1"><div class="hidden xl:flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant"><span class="font-label-md text-label-md text-on-surface-variant">Admin Console</span><span class="material-symbols-outlined text-[16px]">chevron_right</span><span class="font-label-md text-label-md text-primary font-semibold">Product Catalog Management</span></div><div class="relative max-w-md w-full"><span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-outline"><span class="material-symbols-outlined text-[18px]">search</span></span><input class="w-full pl-10 pr-4 py-2 bg-surface-container-lowest rounded-xl font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" placeholder="Search orders, SKUs, customers... (Ctrl + K)" type="text"/></div></div><div class="flex items-center gap-space-sm"><div class="hidden md:flex items-center gap-space-xs px-space-sm py-1.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface">Production • Live</span></div><button class="hidden lg:flex items-center gap-space-xs px-space-md py-2 rounded-xl bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px] text-on-surface-variant">calendar_today</span><span>Oct 1, 2024 - Oct 24, 2024 (Last 30 Days)</span><span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span></button><button class="relative p-2 rounded-xl bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors shadow-sm" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-error text-on-error font-label-sm text-label-sm flex items-center justify-center font-bold">3</span></button><button class="flex items-center gap-space-xs px-space-md py-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md shadow-sm hover:bg-primary-container hover:text-on-primary transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">add</span><span>Add Product</span><span class="material-symbols-outlined text-[16px]">expand_more</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-20 w-full min-h-screen bg-background p-space-lg"><div class="flex flex-col w-full">
+<!-- PAGE HEADER & ACTION CONTROLS -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md mb-space-lg">
+<div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm mb-1">
+<span class="text-secondary font-semibold">Catalog System</span>
+<span>•</span>
+<span>Inventory Hub v2.4</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Manage Products</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+        Overview of organic catalog, inventory levels, certifications, and SKU listings.
+      </p>
+</div>
+<div class="flex items-center flex-wrap gap-space-sm">
+<button class="flex items-center gap-space-xs px-space-md py-2.5 rounded-xl bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-colors font-label-lg text-label-lg shadow-sm" type="button">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">file_download</span>
+<span>Export Catalog (CSV)</span>
+</button>
+<div class="relative">
+<button class="flex items-center gap-space-xs px-space-md py-2.5 rounded-xl bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-colors font-label-lg text-label-lg shadow-sm" id="bulk-menu-btn" type="button">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">checklist</span>
+<span>Bulk Actions</span>
+<span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+</div>
+<button class="flex items-center gap-space-xs px-space-lg py-2.5 rounded-xl bg-primary text-on-primary hover:bg-primary-container transition-colors font-label-lg text-label-lg shadow-[0_4px_16px_rgba(9,52,32,0.18)]" id="open-drawer-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span>Add New Product</span>
+</button>
+</div>
+</div>
+<!-- METRIC TILES / KPI ROW -->
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-space-md mb-space-lg">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_1px_8px_rgba(35,75,53,0.04)] flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Total Active Products</span>
+<div class="flex items-baseline gap-space-xs mt-1">
+<span class="font-display-lg text-headline-lg text-primary">248</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold flex items-center">
+<span class="material-symbols-outlined text-[16px]">trending_up</span> +14 this mo
+          </span>
+</div>
+<span class="font-label-sm text-label-sm text-outline mt-1">Across 8 verified organic categories</span>
+</div>
+<div class="w-11 h-11 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">inventory_2</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_1px_8px_rgba(35,75,53,0.04)] flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Low Stock Warning</span>
+<div class="flex items-baseline gap-space-xs mt-1">
+<span class="font-display-lg text-headline-lg text-tertiary-container">12</span>
+<span class="px-space-xs py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">Under 15 units</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline mt-1">4 SKUs restock PO sent today</span>
+</div>
+<div class="w-11 h-11 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">warning</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_1px_8px_rgba(35,75,53,0.04)] flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Out of Stock</span>
+<div class="flex items-baseline gap-space-xs mt-1">
+<span class="font-display-lg text-headline-lg text-error">3</span>
+<span class="font-label-sm text-label-sm text-error font-medium">Requires supplier sync</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline mt-1">Loss est. ~₹4,820/day</span>
+</div>
+<div class="w-11 h-11 rounded-xl bg-error-container text-on-error-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">remove_shopping_cart</span>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_1px_8px_rgba(35,75,53,0.04)] flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Organic Certified</span>
+<div class="flex items-baseline gap-space-xs mt-1">
+<span class="font-display-lg text-headline-lg text-primary">100%</span>
+<span class="px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">Jaivik / NPOP</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline mt-1">All batches trace-tested</span>
+</div>
+<div class="w-11 h-11 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">verified</span>
+</div>
+</div>
+</div>
+<!-- SEARCH & ADVANCED FILTER CONTROLS -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md mb-space-lg shadow-[0_1px_8px_rgba(35,75,53,0.05)]">
+<div class="flex flex-col lg:flex-row items-stretch lg:items-center gap-space-md">
+<!-- Search Field -->
+<div class="relative flex-1">
+<span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</span>
+<input class="w-full pl-11 pr-10 py-2.5 bg-surface-container-low rounded-xl font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary transition-all" id="product-search-input" placeholder="Search product name, SKU code, certification tags..." type="text"/>
+<button class="absolute inset-y-0 right-0 pr-3 flex items-center text-outline hover:text-on-surface" type="button">
+<span class="material-symbols-outlined text-[18px]">backspace</span>
+</button>
+</div>
+<!-- Filters & Selectors -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<!-- Category Filter -->
+<div class="relative">
+<select class="appearance-none pl-3.5 pr-8 py-2.5 bg-surface-container-low rounded-xl font-label-md text-label-md text-on-surface cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary">
+<option>All Categories (8)</option>
+<option>Fresh Fruits (62)</option>
+<option>Vegetables (54)</option>
+<option>Dry Fruits &amp; Nuts (41)</option>
+<option>Cold-Pressed Oils (26)</option>
+<option>Honey &amp; Spreads (18)</option>
+<option>Superfoods &amp; Seeds (23)</option>
+<option>Pantry &amp; Flour (24)</option>
+</select>
+<span class="material-symbols-outlined text-[18px] text-outline pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2">expand_more</span>
+</div>
+<!-- Stock Status Filter -->
+<div class="relative">
+<select class="appearance-none pl-3.5 pr-8 py-2.5 bg-surface-container-low rounded-xl font-label-md text-label-md text-on-surface cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary">
+<option>All Stock Levels</option>
+<option>Healthy Stock (&gt; 15)</option>
+<option>Low Stock (Alert &lt; 15)</option>
+<option>Out of Stock (0)</option>
+</select>
+<span class="material-symbols-outlined text-[18px] text-outline pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2">expand_more</span>
+</div>
+<!-- Status Filter -->
+<div class="relative">
+<select class="appearance-none pl-3.5 pr-8 py-2.5 bg-surface-container-low rounded-xl font-label-md text-label-md text-on-surface cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary">
+<option>All Statuses</option>
+<option>Active / Published</option>
+<option>Draft</option>
+<option>Archived</option>
+</select>
+<span class="material-symbols-outlined text-[18px] text-outline pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2">expand_more</span>
+</div>
+<!-- Sort Filter -->
+<div class="relative">
+<select class="appearance-none pl-3.5 pr-8 py-2.5 bg-surface-container-low rounded-xl font-label-md text-label-md text-on-surface cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary">
+<option>Sort by: Recently Added</option>
+<option>Sort by: Highest Sales</option>
+<option>Sort by: Stock Level (Asc)</option>
+<option>Sort by: Stock Level (Desc)</option>
+<option>Sort by: Price (Low to High)</option>
+</select>
+<span class="material-symbols-outlined text-[18px] text-outline pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2">swap_vert</span>
+</div>
+<button class="p-2.5 bg-surface-container-low rounded-xl text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" title="Reset Filters" type="button">
+<span class="material-symbols-outlined text-[20px]">filter_alt_off</span>
+</button>
+</div>
+</div>
+<!-- Active Filter Chips Indicator -->
+<div class="flex items-center gap-space-sm mt-space-sm pt-space-sm border-t border-surface-container">
+<span class="font-label-sm text-label-sm text-outline">Active Filters:</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span>Category: All</span>
+</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">
+<span>Warehouse: Pan-India Primary</span>
+<button class="hover:text-error ml-0.5" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-auto">
+        Found <strong class="text-primary font-semibold">248</strong> total catalog items
+      </span>
+</div>
+</div>
+<!-- PRODUCT DATA TABLE CONTAINER -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-[0_1px_8px_rgba(35,75,53,0.06)] overflow-hidden mb-space-lg">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container text-on-surface-variant font-label-md text-label-md">
+<th class="py-3.5 pl-space-lg pr-space-md w-12">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" id="select-all" type="checkbox"/>
+</th>
+<th class="py-3.5 px-space-md">Product Detail</th>
+<th class="py-3.5 px-space-md">Category</th>
+<th class="py-3.5 px-space-md">Weight &amp; Pricing</th>
+<th class="py-3.5 px-space-md">Stock Inventory</th>
+<th class="py-3.5 px-space-md">Status</th>
+<th class="py-3.5 pr-space-lg pl-space-md text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high font-body-sm text-body-sm">
+<!-- ROW 1: Kashmiri Apples -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-4 pl-space-lg pr-space-md">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-4 px-space-md">
+<div class="flex items-center gap-space-md">
+<img class="w-14 h-14 rounded-xl object-cover bg-surface-container-low flex-shrink-0 shadow-sm" data-alt="Close up studio shot of fresh crisp organic Kashmiri red apples with water droplets on clean minimalist cream background, natural soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_OLNMenko1IYoobG0vNyqXu8NPrJdWoSTj06yHFURHsuHq6f7IMpjTKSLbI5CxC6GrtW9ldbUUdl5QEzfbZ9lNmckaYFWypjTW82SGcSYQK84QjK1cfWmBQj97n73O0QriY1loJKwpNZnmX8P6GnvIXGowq1VuZA4t6o91LIxSgCLNBxBP-OSEge659E7sMEG3TaK0dSzneUdZqFK2sLKiVkvXtTHc-KME8sSnas5"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">Organic Kashmiri Apples</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">Jaivik Bharat</span>
+</div>
+<div class="flex items-center gap-space-sm text-outline font-label-sm text-label-sm mt-0.5">
+<span>SKU: <strong class="text-on-surface-variant font-mono">FN-APP-001</strong></span>
+<span>•</span>
+<span>Origin: Shopian, J&amp;K</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-medium">
+                Fresh Fruits
+              </span>
+</td>
+<td class="py-4 px-space-md">
+<div class="flex flex-col">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-title-md text-title-md text-primary font-bold">₹180</span>
+<span class="line-through text-outline font-body-sm text-body-sm">₹220</span>
+<span class="text-secondary font-semibold font-label-sm text-label-sm">18% OFF</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pack: 1 kg (approx 4-5 pcs)</span>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<div class="w-44 flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-secondary font-semibold">184 units</span>
+<span class="text-outline">Healthy</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 78%"></div>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-medium">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Active</span>
+</span>
+</td>
+<td class="py-4 pr-space-lg pl-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="Quick View" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="Edit Product" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" title="Delete" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- ROW 2: California Raw Almonds -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-4 pl-space-lg pr-space-md">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-4 px-space-md">
+<div class="flex items-center gap-space-md">
+<img class="w-14 h-14 rounded-xl object-cover bg-surface-container-low flex-shrink-0 shadow-sm" data-alt="Raw premium organic almonds in clean wooden bowl isolated against neutral warm cream backdrop, studio food photography, warm diffused organic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQtq5LlnqQBHBrpzAu5N-MWZ7rA2vxBI844O671mfXpxf4hh4_gfwCQZJA6OypmoJOrL-WXiwRM8eU3lw-FLU-nHczfNeGYmVHw6NrAoFmhXPJByF0bpNLukyfFv9K9vJ94J59TYdyh5nYQ9r3bqPj-R3lD1AGzHXqM_K61irG3lDXBLtbMgSfTsaPXCfQYVIS3EiZbm-bIInjhf8yXD4yOhkWWgkU1OwRCNMt_7_L"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">California Raw Almonds</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">USDA Organic</span>
+</div>
+<div class="flex items-center gap-space-sm text-outline font-label-sm text-label-sm mt-0.5">
+<span>SKU: <strong class="text-on-surface-variant font-mono">FN-NUT-102</strong></span>
+<span>•</span>
+<span>Non-GMO Verified</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-medium">
+                Dry Fruits &amp; Nuts
+              </span>
+</td>
+<td class="py-4 px-space-md">
+<div class="flex flex-col">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-title-md text-title-md text-primary font-bold">₹399</span>
+<span class="line-through text-outline font-body-sm text-body-sm">₹499</span>
+<span class="text-secondary font-semibold font-label-sm text-label-sm">20% OFF</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pack: 500g vacuum sealed</span>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<div class="w-44 flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-secondary font-semibold">92 units</span>
+<span class="text-outline">Adequate</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 52%"></div>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-medium">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Active</span>
+</span>
+</td>
+<td class="py-4 pr-space-lg pl-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">visibility</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">delete</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+<!-- ROW 3: Farm Fresh Hass Avocado -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-4 pl-space-lg pr-space-md">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-4 px-space-md">
+<div class="flex items-center gap-space-md">
+<img class="w-14 h-14 rounded-xl object-cover bg-surface-container-low flex-shrink-0 shadow-sm" data-alt="Sliced organic Hass avocado showing ripe buttery green texture and pit on artisan ceramic plate, soft daylighting, editorial food shoot style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1pFv0ZyYDrFj_r9yZ88hb-d33_778rZuLjQX6p2kCppqfUG9EaY3EUIy7coqz1ZSgOFGkXZKlLnyOmuzmb13dF6TXsOoQmqrH-wctUqPi7Rqwco2KYIbpxBmIVZGFzF2UgMb5btbtdtcXUGUDVlGLXGmNk51EmODuTj15pKmQ7EmW3SXsawS1n8yVc1liUKCIC4hOWoB_qjBIrmp_CLlRTMp9kc78eKHcnZKJbXVH"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">Farm Fresh Hass Avocado</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">Bio Organic</span>
+</div>
+<div class="flex items-center gap-space-sm text-outline font-label-sm text-label-sm mt-0.5">
+<span>SKU: <strong class="text-on-surface-variant font-mono">FN-AVO-044</strong></span>
+<span>•</span>
+<span>Kodaikanal Estate</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-medium">
+                Fresh Fruits
+              </span>
+</td>
+<td class="py-4 px-space-md">
+<div class="flex flex-col">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-title-md text-title-md text-primary font-bold">₹249</span>
+<span class="line-through text-outline font-body-sm text-body-sm">₹299</span>
+<span class="text-secondary font-semibold font-label-sm text-label-sm">17% OFF</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pack: 2 pcs (Medium-Large)</span>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<div class="w-44 flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-tertiary-container font-semibold">18 units left</span>
+<span class="text-outline">Low Stock</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-tertiary-container rounded-full" style="width: 22%"></div>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-medium">
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span>
+<span>Low Stock</span>
+</span>
+</td>
+<td class="py-4 pr-space-lg pl-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">visibility</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">delete</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+<!-- ROW 4: Cold Pressed Coconut Oil -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-4 pl-space-lg pr-space-md">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-4 px-space-md">
+<div class="flex items-center gap-space-md">
+<img class="w-14 h-14 rounded-xl object-cover bg-surface-container-low flex-shrink-0 shadow-sm" data-alt="Amber glass bottle filled with virgin clear organic coconut oil surrounded by raw fresh coconut halves, soft morning sunlight, natural green foliage blurred background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBN0ovmgCURVTiQPe36b9sqpqpZ80KTgsF9V4y7KMdCgb_lTH9I4SUYh3fAVoDK1_DPOdwdr2V63K37Fe7iN62bgvu20c05-Qu_cKtoWo4ng0WmuVTWlrQaZCpLf2mKr2jmsYYwqHdx4GAdIiabFCqtC1hLIoONTvPSkP2yYV_wRYv5poSSZV_gDXk4tdVtDqqisFzkQMKoAhUYPh2T-D6a6TLsGVerOcfkdn6nM51y"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">Cold Pressed Extra Virgin Coconut Oil</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">NPOP Certified</span>
+</div>
+<div class="flex items-center gap-space-sm text-outline font-label-sm text-label-sm mt-0.5">
+<span>SKU: <strong class="text-on-surface-variant font-mono">FN-OIL-021</strong></span>
+<span>•</span>
+<span>Kerala Wood-Pressed</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-medium">
+                Cold-Pressed Oils
+              </span>
+</td>
+<td class="py-4 px-space-md">
+<div class="flex flex-col">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-title-md text-title-md text-primary font-bold">₹440</span>
+<span class="line-through text-outline font-body-sm text-body-sm">₹490</span>
+<span class="text-secondary font-semibold font-label-sm text-label-sm">10% OFF</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pack: 500ml glass bottle</span>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<div class="w-44 flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-secondary font-semibold">65 units</span>
+<span class="text-outline">Normal</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 44%"></div>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-medium">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Active</span>
+</span>
+</td>
+<td class="py-4 pr-space-lg pl-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">visibility</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">delete</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+<!-- ROW 5: Wild Organic Honey -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-4 pl-space-lg pr-space-md">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-4 px-space-md">
+<div class="flex items-center gap-space-md">
+<img class="w-14 h-14 rounded-xl object-cover bg-surface-container-low flex-shrink-0 shadow-sm" data-alt="Raw unprocessed dark forest honey jar with natural wooden dipper, warm honey dripping naturally, organic farm aesthetic with sun rays, clean high definition food photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDD1bJxRxc9TH5nzC_UeuqO4Y-AagqT7iUvgdst8zpcFWf-ZIMBaosXoMPH-GMyd9AgT_Rl7Rpgh8utR11026w1i2GAhyjsuwD39B5DHyzGAS9PZD_5IW28skKYi60GOoKkOmU2Ak9pAdyF4Dou2GxxGfAA_uLhHIT57bXUtE7z6naXBG11F3zB5GetjbB_K-qghfQCu1LJciA6gTetf8tr70U5ughFsQtyHyoiwywP"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">Wild Organic Forest Honey</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">Raw Unfiltered</span>
+</div>
+<div class="flex items-center gap-space-sm text-outline font-label-sm text-label-sm mt-0.5">
+<span>SKU: <strong class="text-on-surface-variant font-mono">FN-HNY-089</strong></span>
+<span>•</span>
+<span>Sundarbans Foraged</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-medium">
+                Honey &amp; Spreads
+              </span>
+</td>
+<td class="py-4 px-space-md">
+<div class="flex flex-col">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-title-md text-title-md text-primary font-bold">₹320</span>
+<span class="line-through text-outline font-body-sm text-body-sm">₹350</span>
+<span class="text-secondary font-semibold font-label-sm text-label-sm">9% OFF</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pack: 250g hexagonal glass</span>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<div class="w-44 flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-error font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">error</span>
+<span>4 units left</span>
+</span>
+<span class="text-error font-semibold text-[11px] uppercase">Urgent PO</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-error rounded-full" style="width: 8%"></div>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-medium">
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span>
+<span>Low Stock</span>
+</span>
+</td>
+<td class="py-4 pr-space-lg pl-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">visibility</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">delete</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+<!-- ROW 6: Hydroponic Baby Spinach -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-4 pl-space-lg pr-space-md">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-4 px-space-md">
+<div class="flex items-center gap-space-md">
+<img class="w-14 h-14 rounded-xl object-cover bg-surface-container-low flex-shrink-0 shadow-sm" data-alt="Tender vibrant green fresh hydroponic baby spinach leaves freshly harvested in breathable kraft paper packaging, macro food photography with vivid botanical details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOd-F1_ozVhXyvIu0BWmvnTzNGRweJ9nWb-k1fe9uoVnn0O4wTUr9H9zNuwUkV5EiqkKIHQnd97u4rPwHJuuRtuW05KQk0yGbLBu2gRUw5mJBXA1VWbMm60l560S_3BOA58E7Q-V-0PDdUoY4a81KS6TaIfg_khSsxqGXK9TAlLIIB6Tr_fjwU4ZxXjMPMGvGgjSCNfVuU7VSnrl67NZ6_II9CTGw_cXYby4yulnH5"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">Hydroponic Baby Spinach</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">Pesticide Free</span>
+</div>
+<div class="flex items-center gap-space-sm text-outline font-label-sm text-label-sm mt-0.5">
+<span>SKU: <strong class="text-on-surface-variant font-mono">FN-VEG-012</strong></span>
+<span>•</span>
+<span>Pune Vertical Farm</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-medium">
+                Vegetables
+              </span>
+</td>
+<td class="py-4 px-space-md">
+<div class="flex flex-col">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-title-md text-title-md text-primary font-bold">₹65</span>
+<span class="line-through text-outline font-body-sm text-body-sm">₹75</span>
+<span class="text-secondary font-semibold font-label-sm text-label-sm">13% OFF</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pack: 200g box</span>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<div class="w-44 flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-tertiary-container font-semibold">7 packs</span>
+<span class="text-outline">Low Stock</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-tertiary-container rounded-full" style="width: 14%"></div>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-medium">
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span>
+<span>Low Stock</span>
+</span>
+</td>
+<td class="py-4 pr-space-lg pl-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">visibility</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">delete</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+<!-- ROW 7: Alphonso Mango Pulp -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-4 pl-space-lg pr-space-md">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-4 px-space-md">
+<div class="flex items-center gap-space-md">
+<img class="w-14 h-14 rounded-xl object-cover bg-surface-container-low flex-shrink-0 shadow-sm" data-alt="Rich golden organic Ratnagiri Alphonso mango pulp pouring from a rustic clay bowl into a glass jar, vibrant yellow tones, clean studio lighting on warm cream table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj6sre1PHbXJt4VxWjDnFJwaRJBbWONxNHUyGIbe2rbreC1pwUOcNesVmwjOS9NjYhgUajGYcPvVMbQOCew0tEl3JhriP0w5i8Ic87-vXWvMF4alB7KEDpwT5TnkMj_uhuk8TVHNN4K_CLWRvkcZ9BcHJgNkggi5lIOFjNozSbRialcWLn8rUVdlBkcSKnkQHeK15569tmmivJnEjb-x9mOPuzM-Xn0Dd65ezk6oOk"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">Alphonso Mango Pulp (Ratnagiri)</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">GI Tagged</span>
+</div>
+<div class="flex items-center gap-space-sm text-outline font-label-sm text-label-sm mt-0.5">
+<span>SKU: <strong class="text-on-surface-variant font-mono">FN-MNG-085</strong></span>
+<span>•</span>
+<span>100% No Preservatives</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-medium">
+                Pantry &amp; Spreads
+              </span>
+</td>
+<td class="py-4 px-space-md">
+<div class="flex flex-col">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-title-md text-title-md text-primary font-bold">₹280</span>
+<span class="line-through text-outline font-body-sm text-body-sm">₹310</span>
+<span class="text-secondary font-semibold font-label-sm text-label-sm">10% OFF</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pack: 850g tin</span>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<div class="w-44 flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-secondary font-semibold">11 units</span>
+<span class="text-outline">Active</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 20%"></div>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-medium">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Active</span>
+</span>
+</td>
+<td class="py-4 pr-space-lg pl-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">visibility</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">delete</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+<!-- ROW 8: Organic Chia Seeds -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-4 pl-space-lg pr-space-md">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-4 px-space-md">
+<div class="flex items-center gap-space-md">
+<img class="w-14 h-14 rounded-xl object-cover bg-surface-container-low flex-shrink-0 shadow-sm" data-alt="Black and grey organic raw chia seeds overflowing from an artisan ceramic bowl on clean textured beige tabletop, soft directional organic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-be46DAzCIUOrQrMP3Gm47iuydaw0hZ9qmGenWojISSZEYSXbmloD9wS-woU99ZTJuUY8MbH6wsTOpprJOeWUza6YfJ2QAfS8SXR4jl2j9EcqUcpmPzcluhVyRYBK6ZcQhzuWVZWpow0rmqXldAjYhJZmLQFBR6ZbM5K8Xn2-3IPfsk8TIu_sxKjdteqCb7QANqh__6zsJTPDlvee66TjLfijNJDI3APnQqvT7AOi"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">Organic Black Chia Seeds</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">Superfood</span>
+</div>
+<div class="flex items-center gap-space-sm text-outline font-label-sm text-label-sm mt-0.5">
+<span>SKU: <strong class="text-on-surface-variant font-mono">FN-SED-019</strong></span>
+<span>•</span>
+<span>High Omega-3</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-medium">
+                Superfoods
+              </span>
+</td>
+<td class="py-4 px-space-md">
+<div class="flex flex-col">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-title-md text-title-md text-primary font-bold">₹195</span>
+<span class="line-through text-outline font-body-sm text-body-sm">₹225</span>
+<span class="text-secondary font-semibold font-label-sm text-label-sm">13% OFF</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pack: 250g pouch</span>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<div class="w-44 flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-error font-semibold">0 units</span>
+<span class="text-error font-semibold">Out of Stock</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-error rounded-full" style="width: 0%"></div>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-medium">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span>Out of Stock</span>
+</span>
+</td>
+<td class="py-4 pr-space-lg pl-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">visibility</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">delete</span></button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- TABLE PAGINATION FOOTER -->
+<div class="flex flex-col md:flex-row items-center justify-between gap-space-md px-space-lg py-space-md bg-surface-container border-t border-surface-container-high">
+<div class="flex items-center gap-space-md text-on-surface-variant font-label-md text-label-md">
+<span>Showing <strong class="text-on-surface">1</strong> to <strong class="text-on-surface">8</strong> of <strong class="text-on-surface">248</strong> products</span>
+<div class="hidden sm:flex items-center gap-1.5">
+<span class="text-outline">Rows per page:</span>
+<select class="bg-surface-container-lowest text-on-surface px-2 py-1 rounded-lg text-label-sm focus:outline-none focus:ring-1 focus:ring-primary">
+<option>8</option>
+<option>16</option>
+<option>32</option>
+<option>64</option>
+</select>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="p-2 rounded-xl bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors disabled:opacity-40" disabled="" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-9 h-9 rounded-xl bg-primary text-on-primary font-label-md text-label-md font-semibold flex items-center justify-center shadow-sm" type="button">1</button>
+<button class="w-9 h-9 rounded-xl bg-surface-container-lowest text-on-surface hover:bg-surface-container-high font-label-md text-label-md flex items-center justify-center transition-colors" type="button">2</button>
+<button class="w-9 h-9 rounded-xl bg-surface-container-lowest text-on-surface hover:bg-surface-container-high font-label-md text-label-md flex items-center justify-center transition-colors" type="button">3</button>
+<span class="px-1 text-outline font-label-md text-label-md">...</span>
+<button class="w-9 h-9 rounded-xl bg-surface-container-lowest text-on-surface hover:bg-surface-container-high font-label-md text-label-md flex items-center justify-center transition-colors" type="button">31</button>
+<button class="p-2 rounded-xl bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- QUICK INSIGHT BANNER (Enterprise Fresh Nature backoffice style) -->
+<div class="bg-surface-container rounded-2xl p-space-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-space-lg shadow-sm">
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-2xl bg-secondary-container text-on-secondary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[28px]">compost</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary">Zero Synthetic Additives Verification</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 max-w-2xl">
+          Automated batch laboratory verification audits are synchronized daily with Jaivik Bharat (FSSAI) and APEDA registers. 248 products currently comply with pesticide residue zero-tolerance limits.
+        </p>
+</div>
+</div>
+<button class="flex items-center gap-space-xs px-space-md py-2.5 rounded-xl bg-surface-container-lowest text-primary font-label-md text-label-md hover:bg-surface-container-high transition-colors whitespace-nowrap shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+<span>Download Compliance Dossier</span>
+</button>
+</div>
+<!-- SLIDE-OVER DRAWER MODAL: "ADD NEW PRODUCT" -->
+<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-sm z-50 transition-opacity opacity-0 pointer-events-none duration-300" id="drawer-backdrop">
+<div class="fixed inset-y-0 right-0 w-full max-w-3xl bg-surface-container-lowest shadow-[0_20px_60px_rgba(35,75,53,0.2)] flex flex-col translate-x-full transition-transform duration-300 ease-out z-50 overflow-hidden" id="drawer-panel">
+<!-- Drawer Header -->
+<div class="px-space-xl py-space-md bg-surface-container flex items-center justify-between border-b border-surface-container-high">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">add_box</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary leading-tight">Add New Product</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Step 1 of 2: Master catalog specifications</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="p-2 rounded-xl text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" id="close-drawer-btn" type="button">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+</div>
+</div>
+<!-- Drawer Body (Scrollable Form) -->
+<div class="flex-1 overflow-y-auto p-space-xl space-y-space-lg">
+<!-- SECTION 1: Basic Information -->
+<div class="space-y-space-md">
+<div class="flex items-center justify-between">
+<h4 class="font-title-md text-title-md text-primary flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm flex items-center justify-center font-bold">1</span>
+<span>Product Identification</span>
+</h4>
+<span class="font-label-sm text-label-sm text-secondary font-medium">* Required fields</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="md:col-span-2">
+<label class="block font-label-md text-label-md text-on-surface mb-1.5 font-semibold">Product Title *</label>
+<input class="w-full px-space-md py-2.5 bg-surface-container-low rounded-xl font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary" placeholder="e.g. Organic Alphonso Mango Pulp (Export Grade)" type="text" value="Organic Alphonso Mango Pulp"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5 font-semibold">Category *</label>
+<div class="relative">
+<select class="w-full appearance-none px-space-md pr-10 py-2.5 bg-surface-container-low rounded-xl font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary">
+<option>Pantry &amp; Spreads</option>
+<option>Fresh Fruits</option>
+<option>Vegetables</option>
+<option>Dry Fruits &amp; Nuts</option>
+<option>Cold-Pressed Oils</option>
+<option>Honey &amp; Spreads</option>
+<option>Superfoods</option>
+</select>
+<span class="material-symbols-outlined text-[18px] text-outline pointer-events-none absolute right-3 top-1/2 -translate-y-1/2">expand_more</span>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5 font-semibold">SKU Code *</label>
+<input class="w-full px-space-md py-2.5 bg-surface-container-low rounded-xl font-mono text-body-sm text-on-surface uppercase focus:outline-none focus:ring-2 focus:ring-primary" placeholder="e.g. FN-MNG-085" type="text" value="FN-MNG-085"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5 font-semibold">Detailed Organic Origin &amp; Description</label>
+<div class="bg-surface-container-low rounded-xl p-space-sm space-y-2">
+<div class="flex items-center gap-1 border-b border-surface-container pb-1 text-on-surface-variant">
+<button class="p-1 rounded hover:bg-surface-container font-bold text-label-md px-2" type="button">B</button>
+<button class="p-1 rounded hover:bg-surface-container italic text-label-md px-2" type="button">I</button>
+<button class="p-1 rounded hover:bg-surface-container text-label-md px-2" type="button"><span class="material-symbols-outlined text-[16px]">format_list_bulleted</span></button>
+<button class="p-1 rounded hover:bg-surface-container text-label-md px-2" type="button"><span class="material-symbols-outlined text-[16px]">link</span></button>
+</div>
+<textarea class="w-full bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none resize-none p-1" placeholder="Describe farm origin, harvest method, zero preservative standards, and culinary pairings..." rows="3">Harvested directly from certified organic groves in Ratnagiri, Maharashtra. Ripened naturally without calcium carbide. Vacuum processed within 12 hours of harvest to preserve golden aroma and sensory vitality.</textarea>
+</div>
+</div>
+</div>
+<!-- SECTION 2: Media & Image Upload -->
+<div class="space-y-space-md pt-space-sm border-t border-surface-container">
+<h4 class="font-title-md text-title-md text-primary flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm flex items-center justify-center font-bold">2</span>
+<span>Product Imagery (Drag &amp; Drop)</span>
+</h4>
+<div class="flex flex-col md:flex-row gap-space-md items-start">
+<div class="w-full md:w-2/3 border-2 border-dashed border-outline-variant hover:border-primary rounded-2xl p-space-lg flex flex-col items-center justify-center text-center bg-surface-container-low cursor-pointer transition-colors group">
+<div class="w-12 h-12 rounded-xl bg-surface-container-lowest text-primary flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform mb-2">
+<span class="material-symbols-outlined text-[26px]">cloud_upload</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Upload high-res produce photos</span>
+<span class="font-label-sm text-label-sm text-outline mt-1">PNG, JPG, WEBP up to 5MB (1:1 aspect ratio recommended)</span>
+<button class="mt-3 px-space-md py-1.5 rounded-lg bg-surface-container-lowest font-label-sm text-label-sm text-primary shadow-sm hover:bg-surface-container-high" type="button">
+                Browse Files
+              </button>
+</div>
+<!-- Preview Staging -->
+<div class="w-full md:w-1/3 flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Uploaded Assets (2)</span>
+<div class="flex items-center gap-2 p-2 rounded-xl bg-surface-container-low">
+<img class="w-12 h-12 rounded-lg object-cover bg-surface-container shadow-sm" data-alt="Close up photo of Ratnagiri mango pulp jar isolated on cream background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVYTN1LAz7cvkP5o85TiA2FBiWCHNq0Ky1oL0TPiuAfz7F7j_dnVDXieqthIwjAoH4hANTRmk9BtoF9ats-oZUaI77V_B5gZuqBFLJolPj2r9NCQ7KhqZO05gSGZaG0hFO35a56IYNq3e9ZB0_oRoRumnnlt0_aXxIp9Q69tyug-sxoFQTDt24EJbXqMqz7aENaeO21IxaHyDb1rntPjWcu0HgAFSuCtTELqI-JX6Q"/>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-label-sm text-label-sm text-on-surface truncate font-semibold">mango_pulp_main.webp</span>
+<span class="font-label-sm text-label-sm text-secondary">Primary Cover</span>
+</div>
+<button class="text-outline hover:text-error p-1" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<div class="flex items-center gap-2 p-2 rounded-xl bg-surface-container-low">
+<img class="w-12 h-12 rounded-lg object-cover bg-surface-container shadow-sm" data-alt="Harvesting fresh ripe Alphonso mangoes in lush green orchard farm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArCMtikZyHm1esua3WOqCHnI6cH6yz4gckRCZjoUg4UXPInSZ2iSr-8_0xIE_hcBpg1J3bktOqWevYzudrPnRwtmqRiSpEN2KTirdXW_nloWYTWX8SMYXA6pM7nzGdylFwhc7ZForHqhOAOm250BQAXs53WXK_CsVphh_1kT8V_YKKjgtRGkf9hAgcQbisvcIHqszKG3Gk6mXmBE1zQaupS9rbMdsFrljSBeGjlWfJ"/>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-label-sm text-label-sm text-on-surface truncate font-semibold">farm_harvest_shot.webp</span>
+<span class="font-label-sm text-label-sm text-outline">Secondary</span>
+</div>
+<button class="text-outline hover:text-error p-1" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION 3: Pricing & Inventory Metrics -->
+<div class="space-y-space-md pt-space-sm border-t border-surface-container">
+<h4 class="font-title-md text-title-md text-primary flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm flex items-center justify-center font-bold">3</span>
+<span>Pricing, Packaging &amp; Stock Levels</span>
+</h4>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5 font-semibold">Selling Price (₹) *</label>
+<div class="relative">
+<span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-outline font-bold">₹</span>
+<input class="w-full pl-8 pr-space-md py-2.5 bg-surface-container-low rounded-xl font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary font-semibold" type="number" value="280"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5 font-semibold">Original MRP (₹)</label>
+<div class="relative">
+<span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-outline font-bold">₹</span>
+<input class="w-full pl-8 pr-space-md py-2.5 bg-surface-container-low rounded-xl font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" type="number" value="310"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5 font-semibold">GST Rate</label>
+<select class="w-full px-space-md py-2.5 bg-surface-container-low rounded-xl font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary">
+<option>5% GST (Essential Groceries)</option>
+<option>0% (Unprocessed Fresh)</option>
+<option>12% (Processed Gourmet)</option>
+<option>18% (Commercial Pantry)</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5 font-semibold">Unit &amp; Net Weight</label>
+<input class="w-full px-space-md py-2.5 bg-surface-container-low rounded-xl font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" placeholder="e.g. 1 kg, 500g, 250ml" type="text" value="850g Tin"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5 font-semibold">Initial Stock Quantity</label>
+<input class="w-full px-space-md py-2.5 bg-surface-container-low rounded-xl font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" type="number" value="45"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5 font-semibold">Reorder Alert Threshold</label>
+<input class="w-full px-space-md py-2.5 bg-surface-container-low rounded-xl font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" type="number" value="15"/>
+</div>
+</div>
+</div>
+<!-- SECTION 4: Nutrition & Organic Certifications -->
+<div class="space-y-space-md pt-space-sm border-t border-surface-container">
+<h4 class="font-title-md text-title-md text-primary flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm flex items-center justify-center font-bold">4</span>
+<span>Certifications &amp; Traceability</span>
+</h4>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-space-sm">
+<label class="flex items-center gap-2 p-3 rounded-xl bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface">Jaivik Bharat</span>
+</label>
+<label class="flex items-center gap-2 p-3 rounded-xl bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface">USDA Organic</span>
+</label>
+<label class="flex items-center gap-2 p-3 rounded-xl bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface">NPOP India</span>
+</label>
+<label class="flex items-center gap-2 p-3 rounded-xl bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface">Non-GMO Verified</span>
+</label>
+<label class="flex items-center gap-2 p-3 rounded-xl bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface">GI Tagged Produce</span>
+</label>
+<label class="flex items-center gap-2 p-3 rounded-xl bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface">Fair-Trade Certified</span>
+</label>
+</div>
+<!-- Nutritional Grid Mini -->
+<div class="bg-surface-container-low rounded-xl p-space-md">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold block mb-2">Nutritional Values (per 100g)</span>
+<div class="grid grid-cols-4 gap-space-sm text-center">
+<div class="bg-surface-container-lowest p-2 rounded-lg">
+<span class="font-label-sm text-label-sm text-outline block">Calories</span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">96 kcal</span>
+</div>
+<div class="bg-surface-container-lowest p-2 rounded-lg">
+<span class="font-label-sm text-label-sm text-outline block">Protein</span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">0.8g</span>
+</div>
+<div class="bg-surface-container-lowest p-2 rounded-lg">
+<span class="font-label-sm text-label-sm text-outline block">Carbs</span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">23.2g</span>
+</div>
+<div class="bg-surface-container-lowest p-2 rounded-lg">
+<span class="font-label-sm text-label-sm text-outline block">Fat</span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">0.2g</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Drawer Footer Action Bar -->
+<div class="px-space-xl py-space-md bg-surface-container flex items-center justify-between border-t border-surface-container-high">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-medium">Ready to catalog publish</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-2.5 rounded-xl bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md" id="cancel-drawer-btn" type="button">
+            Cancel
+          </button>
+<button class="px-space-md py-2.5 rounded-xl bg-surface-container-lowest text-primary font-semibold hover:bg-surface-container-high transition-colors font-label-md text-label-md" type="button">
+            Save as Draft
+          </button>
+<button class="flex items-center gap-space-xs px-space-lg py-2.5 rounded-xl bg-primary text-on-primary hover:bg-primary-container transition-colors font-label-md text-label-md font-semibold shadow-md" id="submit-publish-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">publish</span>
+<span>Publish Product</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- TOAST NOTIFICATION PREVIEW (Triggerable via JS) -->
+<div class="fixed bottom-6 right-6 bg-primary text-on-primary px-space-lg py-space-md rounded-2xl shadow-[0_12px_36px_rgba(9,52,32,0.25)] flex items-center gap-space-md transform translate-y-24 opacity-0 transition-all duration-300 z-50" id="toast-notification">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold">Product Catalog Updated</span>
+<span class="font-label-sm text-label-sm text-on-primary-container">SKU listing synchronized with pan-India distribution hubs.</span>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    const openBtn = document.getElementById('open-drawer-btn');
+    const closeBtn = document.getElementById('close-drawer-btn');
+    const cancelBtn = document.getElementById('cancel-drawer-btn');
+    const backdrop = document.getElementById('drawer-backdrop');
+    const panel = document.getElementById('drawer-panel');
+    const publishBtn = document.getElementById('submit-publish-btn');
+    const toast = document.getElementById('toast-notification');
+    const selectAll = document.getElementById('select-all');
+
+    function openDrawer() {
+      backdrop.classList.remove('pointer-events-none', 'opacity-0');
+      backdrop.classList.add('opacity-100');
+      panel.classList.remove('translate-x-full');
+      panel.classList.add('translate-x-0');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeDrawer() {
+      backdrop.classList.add('opacity-0', 'pointer-events-none');
+      backdrop.classList.remove('opacity-100');
+      panel.classList.add('translate-x-full');
+      panel.classList.remove('translate-x-0');
+      document.body.style.overflow = '';
+    }
+
+    function showToast() {
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+      setTimeout(() => {
+        toast.classList.remove('translate-y-0', 'opacity-100');
+        toast.classList.add('translate-y-24', 'opacity-0');
+      }, 4000);
+    }
+
+    if (openBtn) openBtn.addEventListener('click', openDrawer);
+    if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+    if (cancelBtn) cancelBtn.addEventListener('click', closeDrawer);
+
+    if (backdrop) {
+      backdrop.addEventListener('click', function (e) {
+        if (e.target === backdrop) closeDrawer();
+      });
+    }
+
+    if (publishBtn) {
+      publishBtn.addEventListener('click', function () {
+        closeDrawer();
+        setTimeout(showToast, 350);
+      });
+    }
+
+    if (selectAll) {
+      selectAll.addEventListener('change', function () {
+        const checkboxes = document.querySelectorAll('tbody input[type="checkbox"]');
+        checkboxes.forEach((cb) => {
+          cb.checked = selectAll.checked;
+        });
+      });
+    }
+  })();
+</script></main></div></body></html>
