@@ -1,52 +1,26 @@
 import { createContext, useContext, useEffect, useState } from 'react'
 import { ALL_PRODUCTS, SAMPLE_ADDRESSES, SAMPLE_ORDERS } from '../data/catalogData'
+import { useAuth } from './AuthContext'
 
 const StoreContext = createContext(null)
 
-const CART_STORAGE_KEY = 'fresh_nature_cart_v2'
-const WISHLIST_STORAGE_KEY = 'fresh_nature_wishlist_v1'
+const CARTS_STORAGE_KEY = 'fresh_nature_user_carts_v3'
+const WISHLISTS_STORAGE_KEY = 'fresh_nature_user_wishlists_v3'
+const COUPONS_STORAGE_KEY = 'fresh_nature_user_coupons_v3'
 const ADDRESS_STORAGE_KEY = 'fresh_nature_address_v1'
 const ORDERS_STORAGE_KEY = 'fresh_nature_orders_v1'
 
-const INITIAL_CART = [
-  {
-    id: 'kashmiri-apples',
-    slug: 'kashmiri-apples',
-    name: 'Organic Kashmiri Apples',
-    weight: '1 kg Net Box',
-    price: 180,
-    mrp: 220,
-    image: '/images/stitch/stitch-8d28332457e0.jpg',
-    qty: 2,
-  },
-  {
-    id: 'california-almonds',
-    slug: 'california-almonds',
-    name: 'California Raw Almonds',
-    weight: '500 g Box',
-    price: 480,
-    mrp: 550,
-    image: '/images/stitch/stitch-9dc8e0bceb6e.jpg',
-    qty: 1,
-  },
-  {
-    id: 'virgin-coconut-oil',
-    slug: 'virgin-coconut-oil',
-    name: 'Cold Pressed Virgin Coconut Oil',
-    weight: '500 ml Glass Jar',
-    price: 349,
-    mrp: 399,
-    image: '/images/stitch/stitch-ade6d86fbf4c.jpg',
-    qty: 1,
-  },
-]
-
-const INITIAL_WISHLIST = [
-  'kashmiri-apples',
-  'hass-avocado',
-  'organic-chia-seeds',
-  'cold-pressed-green-elixir',
-]
+// Clean up stale hardcoded demo keys from legacy versions once on module load
+if (typeof window !== 'undefined') {
+  try {
+    localStorage.removeItem('fresh_nature_cart_v2')
+    localStorage.removeItem('fresh_nature_wishlist_v1')
+    localStorage.removeItem('fresh_nature_cart')
+    localStorage.removeItem('fresh_nature_wishlist')
+  } catch (e) {
+    console.error(e)
+  }
+}
 
 let toastCounter = 0
 let orderCounter = 1000
@@ -61,29 +35,39 @@ function generateAddressId() {
 }
 
 export function StoreProvider({ children }) {
-  // 1. Cart Items with localStorage
-  const [cartItems, setCartItems] = useState(() => {
+  const { currentUser } = useAuth()
+  // Active identity key for user-specific data isolation
+  const userKey = currentUser ? `user_${currentUser.uid}` : 'guest'
+
+  // 1. Carts mapped by userKey (empty array by default for new visitors & users)
+  const [carts, setCarts] = useState(() => {
     try {
-      const saved = localStorage.getItem(CART_STORAGE_KEY)
-      return saved ? JSON.parse(saved) : INITIAL_CART
+      const saved = localStorage.getItem(CARTS_STORAGE_KEY)
+      return saved ? JSON.parse(saved) : {}
     } catch {
-      return INITIAL_CART
+      return {}
     }
   })
 
-  // 2. Wishlist IDs with localStorage
-  const [wishlistIds, setWishlistIds] = useState(() => {
+  // 2. Wishlists mapped by userKey (empty array by default)
+  const [wishlists, setWishlists] = useState(() => {
     try {
-      const saved = localStorage.getItem(WISHLIST_STORAGE_KEY)
-      return saved ? JSON.parse(saved) : INITIAL_WISHLIST
+      const saved = localStorage.getItem(WISHLISTS_STORAGE_KEY)
+      return saved ? JSON.parse(saved) : {}
     } catch {
-      return INITIAL_WISHLIST
+      return {}
     }
   })
 
-  // 3. Coupon state
-  const [couponCode, setCouponCode] = useState('FRESH20')
-  const [couponDiscountPercent, setCouponDiscountPercent] = useState(20)
+  // 3. Coupons mapped by userKey (empty by default, no coupon pre-applied)
+  const [coupons, setCoupons] = useState(() => {
+    try {
+      const saved = localStorage.getItem(COUPONS_STORAGE_KEY)
+      return saved ? JSON.parse(saved) : {}
+    } catch {
+      return {}
+    }
+  })
 
   // 4. Addresses & Selected Address
   const [addresses, setAddresses] = useState(() => {
@@ -106,10 +90,10 @@ export function StoreProvider({ children }) {
     }
   })
 
-  // 6. User Auth mock
+  // 6. User profile fallback
   const [user, setUser] = useState({
-    name: 'Aarav Sharma',
-    email: 'aarav.sharma@example.com',
+    name: currentUser?.displayName || 'Aarav Sharma',
+    email: currentUser?.email || 'aarav.sharma@example.com',
     phone: '+91 98765 43210',
     memberSince: 'March 2024',
     tier: 'Nature Gold Member',
@@ -127,23 +111,14 @@ export function StoreProvider({ children }) {
     }, 3200)
   }
 
-  // Sync to localStorage
-  useEffect(() => {
-    try {
-      localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cartItems))
-    } catch (e) {
-      console.error(e)
-    }
-  }, [cartItems])
+  // Active user data slices
+  const cartItems = carts[userKey] || []
+  const wishlistIds = wishlists[userKey] || []
+  const currentCoupon = coupons[userKey] || { code: '', percent: 0 }
+  const couponCode = currentCoupon.code || ''
+  const couponDiscountPercent = currentCoupon.percent || 0
 
-  useEffect(() => {
-    try {
-      localStorage.setItem(WISHLIST_STORAGE_KEY, JSON.stringify(wishlistIds))
-    } catch (e) {
-      console.error(e)
-    }
-  }, [wishlistIds])
-
+  // Sync addresses and orders
   useEffect(() => {
     try {
       localStorage.setItem(ADDRESS_STORAGE_KEY, JSON.stringify(addresses))
@@ -162,33 +137,45 @@ export function StoreProvider({ children }) {
 
   // Cart operations
   const addToCart = (product, qty = 1, packSize = null) => {
-    setCartItems((prev) => {
-      const existingIndex = prev.findIndex((item) => item.id === product.id)
+    const validQty = Math.max(1, Number(qty) || 1)
+    setCarts((prevCarts) => {
+      const userCart = prevCarts[userKey] || []
+      const existingIndex = userCart.findIndex((item) => item.id === product.id)
+      let updatedUserCart
       if (existingIndex > -1) {
-        return prev.map((item, idx) =>
-          idx === existingIndex ? { ...item, qty: item.qty + qty } : item,
+        updatedUserCart = userCart.map((item, idx) =>
+          idx === existingIndex ? { ...item, qty: item.qty + validQty } : item,
         )
+      } else {
+        updatedUserCart = [
+          ...userCart,
+          {
+            id: product.id,
+            slug: product.slug || product.id,
+            name: product.name,
+            price: product.price,
+            mrp: product.mrp || Math.round(product.price * 1.2),
+            weight: packSize || product.weight || '1 unit',
+            image: product.image || '/images/stitch/stitch-2c73aad21928.jpg',
+            qty: validQty,
+          },
+        ]
       }
-      return [
-        ...prev,
-        {
-          id: product.id,
-          slug: product.slug || product.id,
-          name: product.name,
-          price: product.price,
-          mrp: product.mrp || Math.round(product.price * 1.2),
-          weight: packSize || product.weight || '1 unit',
-          image: product.image || '/images/stitch/stitch-2c73aad21928.jpg',
-          qty,
-        },
-      ]
+      const nextCarts = { ...prevCarts, [userKey]: updatedUserCart }
+      try {
+        localStorage.setItem(CARTS_STORAGE_KEY, JSON.stringify(nextCarts))
+      } catch (e) {
+        console.error(e)
+      }
+      return nextCarts
     })
-    showToast(`Added ${qty}x ${product.name} to Cart`)
+    showToast(`Added ${validQty}x ${product.name} to Cart`)
   }
 
   const updateQty = (productId, delta) => {
-    setCartItems((prev) =>
-      prev
+    setCarts((prevCarts) => {
+      const userCart = prevCarts[userKey] || []
+      const updatedUserCart = userCart
         .map((item) => {
           if (item.id === productId) {
             const newQty = item.qty + delta
@@ -196,29 +183,63 @@ export function StoreProvider({ children }) {
           }
           return item
         })
-        .filter(Boolean),
-    )
+        .filter(Boolean)
+      const nextCarts = { ...prevCarts, [userKey]: updatedUserCart }
+      try {
+        localStorage.setItem(CARTS_STORAGE_KEY, JSON.stringify(nextCarts))
+      } catch (e) {
+        console.error(e)
+      }
+      return nextCarts
+    })
   }
 
   const removeFromCart = (productId) => {
-    setCartItems((prev) => prev.filter((item) => item.id !== productId))
+    setCarts((prevCarts) => {
+      const userCart = prevCarts[userKey] || []
+      const updatedUserCart = userCart.filter((item) => item.id !== productId)
+      const nextCarts = { ...prevCarts, [userKey]: updatedUserCart }
+      try {
+        localStorage.setItem(CARTS_STORAGE_KEY, JSON.stringify(nextCarts))
+      } catch (e) {
+        console.error(e)
+      }
+      return nextCarts
+    })
     showToast('Item removed from cart', 'info')
   }
 
   const clearCart = () => {
-    setCartItems([])
+    setCarts((prevCarts) => {
+      const nextCarts = { ...prevCarts, [userKey]: [] }
+      try {
+        localStorage.setItem(CARTS_STORAGE_KEY, JSON.stringify(nextCarts))
+      } catch (e) {
+        console.error(e)
+      }
+      return nextCarts
+    })
   }
 
   // Wishlist operations
   const toggleWishlist = (productId) => {
-    setWishlistIds((prev) => {
-      const exists = prev.includes(productId)
-      const next = exists ? prev.filter((id) => id !== productId) : [...prev, productId]
+    setWishlists((prevWishlists) => {
+      const userWishlist = prevWishlists[userKey] || []
+      const exists = userWishlist.includes(productId)
+      const nextWishlist = exists
+        ? userWishlist.filter((id) => id !== productId)
+        : [...userWishlist, productId]
+      const nextWishlists = { ...prevWishlists, [userKey]: nextWishlist }
+      try {
+        localStorage.setItem(WISHLISTS_STORAGE_KEY, JSON.stringify(nextWishlists))
+      } catch (e) {
+        console.error(e)
+      }
       showToast(
         exists ? 'Removed from Wishlist' : 'Saved to Wishlist ❤️',
         exists ? 'info' : 'success',
       )
-      return next
+      return nextWishlists
     })
   }
 
@@ -227,24 +248,40 @@ export function StoreProvider({ children }) {
   // Coupon handling
   const applyCoupon = (code) => {
     const clean = code.trim().toUpperCase()
+    let newCoupon = null
     if (clean === 'FRESH20') {
-      setCouponCode('FRESH20')
-      setCouponDiscountPercent(20)
+      newCoupon = { code: 'FRESH20', percent: 20 }
       showToast('Coupon FRESH20 applied: 20% discount!', 'success')
-      return { success: true, message: 'Coupon FRESH20 applied!' }
     } else if (clean === 'ORGANIC10') {
-      setCouponCode('ORGANIC10')
-      setCouponDiscountPercent(10)
+      newCoupon = { code: 'ORGANIC10', percent: 10 }
       showToast('Coupon ORGANIC10 applied: 10% discount!', 'success')
-      return { success: true, message: 'Coupon ORGANIC10 applied!' }
+    } else {
+      showToast('Invalid coupon code. Try FRESH20', 'error')
+      return { success: false, message: 'Invalid coupon code' }
     }
-    showToast('Invalid coupon code. Try FRESH20', 'error')
-    return { success: false, message: 'Invalid coupon code' }
+
+    setCoupons((prevCoupons) => {
+      const nextCoupons = { ...prevCoupons, [userKey]: newCoupon }
+      try {
+        localStorage.setItem(COUPONS_STORAGE_KEY, JSON.stringify(nextCoupons))
+      } catch (e) {
+        console.error(e)
+      }
+      return nextCoupons
+    })
+    return { success: true, message: `Coupon ${newCoupon.code} applied!` }
   }
 
   const removeCoupon = () => {
-    setCouponCode('')
-    setCouponDiscountPercent(0)
+    setCoupons((prevCoupons) => {
+      const nextCoupons = { ...prevCoupons, [userKey]: { code: '', percent: 0 } }
+      try {
+        localStorage.setItem(COUPONS_STORAGE_KEY, JSON.stringify(nextCoupons))
+      } catch (e) {
+        console.error(e)
+      }
+      return nextCoupons
+    })
     showToast('Coupon removed', 'info')
   }
 
@@ -308,12 +345,16 @@ export function StoreProvider({ children }) {
     return newOrder
   }
 
-  // Calculations
+  // Accurate Calculations: 0 when cart is empty
   const subtotal = cartItems.reduce((sum, item) => sum + item.price * item.qty, 0)
   const deliveryFee = subtotal === 0 || subtotal >= 499 ? 0 : 49
-  const discountAmount = Math.round((subtotal * couponDiscountPercent) / 100)
-  const gstAmount = Math.round(subtotal * 0.05)
-  const totalAmount = Math.max(0, subtotal - discountAmount + deliveryFee + gstAmount)
+  const discountAmount =
+    subtotal > 0 && couponDiscountPercent > 0
+      ? Math.round((subtotal * couponDiscountPercent) / 100)
+      : 0
+  const gstAmount = subtotal > 0 ? Math.round(subtotal * 0.05) : 0
+  const totalAmount =
+    subtotal > 0 ? Math.max(0, subtotal - discountAmount + deliveryFee + gstAmount) : 0
   const cartCount = cartItems.reduce((sum, item) => sum + item.qty, 0)
   const wishlistCount = wishlistIds.length
 

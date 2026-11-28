@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useStore } from '../context/StoreContext'
 import { Breadcrumbs, Container, Icon } from '../components/ui'
@@ -24,6 +24,13 @@ export default function CheckoutPage() {
   const [deliverySlot, setDeliverySlot] = useState('express')
   const [paymentMethod, setPaymentMethod] = useState('upi')
   const [showNewAddressForm, setShowNewAddressForm] = useState(false)
+
+  // Redirect if cart is empty
+  useEffect(() => {
+    if (cartItems.length === 0) {
+      navigate('/cart')
+    }
+  }, [cartItems.length, navigate])
 
   // New Address form state
   const [formData, setFormData] = useState({
@@ -60,7 +67,6 @@ export default function CheckoutPage() {
   }
 
   if (cartItems.length === 0) {
-    navigate('/cart')
     return null
   }
 

@@ -33,9 +33,9 @@ const MOBILE_BOTTOM_LINKS = [
  * matching the Fresh Nature Google Stitch prototypes.
  */
 export function Navbar({
-  wishlistCount = 4,
-  cartCount = 3,
-  cartTotal = 1189,
+  wishlistCount = 0,
+  cartCount = 0,
+  cartTotal = 0,
 }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const [mobileSearchOpen, setMobileSearchOpen] = useState(false)
@@ -267,7 +267,9 @@ export function Navbar({
                 )}
               </div>
               <span className="hidden md:inline-block font-label-md text-label-md font-medium text-on-primary whitespace-nowrap">
-                ₹{cartTotal.toLocaleString('en-IN')} · {cartCount} items
+                {cartCount > 0
+                  ? `₹${cartTotal.toLocaleString('en-IN')} · ${cartCount} items`
+                  : 'Cart'}
               </span>
             </Link>
           </div>
