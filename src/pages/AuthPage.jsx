@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { useNavigate, useLocation, Link } from 'react-router-dom'
 import { useAuth, getFriendlyErrorMessage } from '../context/AuthContext'
 import { useStore } from '../context/StoreContext'
@@ -9,11 +9,13 @@ export default function AuthPage() {
   const navigate = useNavigate()
   const location = useLocation()
   const {
+    currentUser,
     loginWithEmail,
     registerWithEmail,
     signInWithGoogle,
     resetPassword,
     isFirebaseConfigured,
+    redirectError,
   } = useAuth()
   const { showToast } = useStore()
 
@@ -33,6 +35,18 @@ export default function AuthPage() {
   const [errorMessage, setErrorMessage] = useState('')
   const [successMessage, setSuccessMessage] = useState('')
 
+  // Determine post-login redirect destination
+  const from = location.state?.from?.pathname || '/'
+
+  // Auto-navigate if user is already logged in or returns successfully from redirect sign-in
+  useEffect(() => {
+    if (currentUser) {
+      navigate(from, { replace: true })
+    }
+  }, [currentUser, from, navigate])
+
+  const activeError = errorMessage || redirectError
+
   // Login form state
   const [loginEmail, setLoginEmail] = useState('')
   const [loginPassword, setLoginPassword] = useState('')
@@ -51,9 +65,6 @@ export default function AuthPage() {
   const [forgotSubmitting, setForgotSubmitting] = useState(false)
   const [forgotSuccess, setForgotSuccess] = useState(false)
   const [forgotError, setForgotError] = useState('')
-
-  // Determine post-login redirect destination
-  const from = location.state?.from?.pathname || '/'
 
   // 1. Handle Email Login
   const handleLoginSubmit = async (e) => {
@@ -128,7 +139,9 @@ export default function AuthPage() {
       showToast('Signed in successfully with Google!')
       navigate(from, { replace: true })
     } catch (err) {
-      setErrorMessage(getFriendlyErrorMessage(err))
+      if (err?.code !== 'auth/popup-closed-by-user') {
+        setErrorMessage(getFriendlyErrorMessage(err))
+      }
     } finally {
       setGoogleLoading(false)
     }
@@ -322,10 +335,10 @@ export default function AuthPage() {
           </div>
 
           {/* Error & Success Feedback Alerts */}
-          {errorMessage && (
+          {activeError && (
             <div className="mb-5 p-3.5 rounded-xl bg-error/10 border border-error/30 text-error flex items-start gap-2.5 text-body-sm font-medium animate-fade-in">
               <Icon name="error" size={20} className="shrink-0 mt-0.5" />
-              <span>{errorMessage}</span>
+              <span>{activeError}</span>
             </div>
           )}
 

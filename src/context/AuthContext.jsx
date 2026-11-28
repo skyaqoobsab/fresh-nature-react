@@ -3,6 +3,8 @@ import {
   signInWithEmailAndPassword,
   createUserWithEmailAndPassword,
   signInWithPopup,
+  signInWithRedirect,
+  getRedirectResult,
   signOut,
   sendPasswordResetEmail,
   updateProfile,
@@ -32,9 +34,11 @@ export function getFriendlyErrorMessage(error) {
     case 'auth/popup-closed-by-user':
       return 'Google sign-in was cancelled before completion.'
     case 'auth/popup-blocked':
-      return 'The sign-in popup was blocked by your browser. Please allow popups.'
+      return 'The Google sign-in popup was blocked by your browser. Redirecting...'
+    case 'auth/popup-timeout':
+      return 'Google popup timed out or was blocked. Redirecting...'
     case 'auth/unauthorized-domain':
-      return 'This domain (localhost) is not authorized in your Firebase Console. Add it under Authentication > Settings > Authorized domains.'
+      return 'This domain is not authorized in your Firebase Console. Add it under Authentication > Settings > Authorized domains.'
     case 'auth/operation-not-allowed':
       return 'This sign-in method is not enabled in your Firebase Console (Authentication > Sign-in method).'
     case 'auth/network-request-failed':
@@ -49,10 +53,24 @@ export function getFriendlyErrorMessage(error) {
 export function AuthProvider({ children }) {
   const [currentUser, setCurrentUser] = useState(null)
   const [loading, setLoading] = useState(Boolean(auth))
+  const [redirectError, setRedirectError] = useState('')
 
   useEffect(() => {
     if (!auth) return
 
+    // 1. Process redirect result if returning from signInWithRedirect
+    getRedirectResult(auth)
+      .then((result) => {
+        if (result?.user) {
+          setCurrentUser(result.user)
+        }
+      })
+      .catch((error) => {
+        console.error('[Fresh Nature Auth] Redirect authentication error:', error)
+        setRedirectError(getFriendlyErrorMessage(error))
+      })
+
+    // 2. Listen to active auth state
     const unsubscribe = onAuthStateChanged(auth, (user) => {
       setCurrentUser(user)
       setLoading(false)
@@ -96,17 +114,64 @@ export function AuthProvider({ children }) {
     return userCredential
   }
 
-  // 3. Sign In with Google Popup
+  // 3. Sign In with Google (Popup with automatic Redirect fallback)
   const signInWithGoogle = async () => {
     if (!isFirebaseConfigured || !auth || !googleProvider) {
       throw new Error(
         'Firebase Google Authentication is not configured yet. Please add your Firebase credentials to .env and enable Google in the Firebase Console.'
       )
     }
-    return signInWithPopup(auth, googleProvider)
+
+    try {
+      // Race popup against a 3.5s timeout.
+      // In browsers where third-party cookies or cross-origin iframes are restricted,
+      // signInWithPopup hangs indefinitely without resolving or rejecting.
+      // This timeout ensures it fails fast and smoothly initiates signInWithRedirect.
+      const popupPromise = signInWithPopup(auth, googleProvider)
+
+      const timeoutPromise = new Promise((_, reject) => {
+        setTimeout(() => {
+          const timeoutErr = new Error(
+            'Google popup timed out or was blocked by browser cross-origin policy.'
+          )
+          timeoutErr.code = 'auth/popup-timeout'
+          reject(timeoutErr)
+        }, 3500)
+      })
+
+      return await Promise.race([popupPromise, timeoutPromise])
+    } catch (popupError) {
+      const isPopupBlockedOrTimedOut =
+        popupError?.code === 'auth/popup-blocked' ||
+        popupError?.code === 'auth/popup-timeout' ||
+        popupError?.code === 'auth/cancelled-popup-request' ||
+        popupError?.code === 'auth/internal-error' ||
+        popupError?.message?.toLowerCase().includes('popup')
+
+      if (isPopupBlockedOrTimedOut) {
+        console.warn(
+          '[Fresh Nature Auth] Popup unavailable or blocked; redirecting to Google...',
+          popupError
+        )
+        return await signInWithRedirect(auth, googleProvider)
+      }
+
+      // If user intentionally closed popup, throw the error
+      throw popupError
+    }
   }
 
-  // 4. Log Out
+  // 4. Explicit Direct Google Redirect Sign-In
+  const signInWithGoogleRedirect = async () => {
+    if (!isFirebaseConfigured || !auth || !googleProvider) {
+      throw new Error(
+        'Firebase Google Authentication is not configured yet. Please add your Firebase credentials to .env and enable Google in the Firebase Console.'
+      )
+    }
+    return signInWithRedirect(auth, googleProvider)
+  }
+
+  // 5. Log Out
   const logout = async () => {
     if (!auth) {
       setCurrentUser(null)
@@ -115,7 +180,7 @@ export function AuthProvider({ children }) {
     return signOut(auth)
   }
 
-  // 5. Send Password Reset Email
+  // 6. Send Password Reset Email
   const resetPassword = async (email) => {
     if (!isFirebaseConfigured || !auth) {
       throw new Error(
@@ -140,9 +205,12 @@ export function AuthProvider({ children }) {
       : null,
     loading,
     isFirebaseConfigured,
+    redirectError,
+    clearRedirectError: () => setRedirectError(''),
     loginWithEmail,
     registerWithEmail,
     signInWithGoogle,
+    signInWithGoogleRedirect,
     logout,
     resetPassword,
   }
